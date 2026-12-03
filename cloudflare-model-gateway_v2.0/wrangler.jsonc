@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "llm-chat-gateway",
+  "main": "src/gateway.js",
+  "compatibility_date": "2026-12-03",
+  "vars": {
+    "DEEPSEEK_MODEL": "deepseek-flash",
+    "GEMINI_MODEL": "gemini-4-hydrogen",
+    "MAX_BODY_BYTES": "32768",
+    "MAX_OUTPUT_TOKENS": "8192",
+    "UPSTREAM_TIMEOUT_MS": "25000",
+    "MAX_UPSTREAM_TOTAL_MS": "60000",
+    "ALLOWED_ORIGIN": "*"
+  }
+}
