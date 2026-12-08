@@ -1,0 +1,57 @@
+{
+  "status": "PASS",
+  "checks": {
+    "scripts": [
+      "analyze_evaluation.py",
+      "build_vocabulary.py",
+      "check_resources.py",
+      "common.py",
+      "evaluate_predictions.py",
+      "export_statistics.py",
+      "generate_report.py",
+      "preserve_derived_sources.py",
+      "refresh_corrections.py",
+      "run_full_stats.py",
+      "validate_stage2.py"
+    ],
+    "source_v3_git_status": "",
+    "correction_verified": {
+      "file": "剑拥明月.txt",
+      "normalized_line": 10790,
+      "text": "第十五回 来递给她。",
+      "insert_before_corpus_line": 10696
+    },
+    "derived_hashes_verified": 16,
+    "tokenized_books_recomputed": 16,
+    "exported_statistics": {
+      "unigram_rows": 490486,
+      "unigram_sum": 5071422,
+      "bigram_rows": 2824158,
+      "bigram_sum": 4785650
+    },
+    "resource_status_counts": {
+      "A_exact_token": 2029,
+      "B_raw_substring_only": 155,
+      "C_not_found": 229
+    },
+    "manual_review_counts": {
+      "not_reviewed": 2383,
+      "compositional_or_longer_token_not_error": 25,
+      "boundary_candidate_uncertain": 5
+    },
+    "evaluation": {
+      "per_book_overall_rows": 32,
+      "micro_rows": 2,
+      "macro_rows": 2
+    },
+    "compileall_returncode": 0,
+    "delivery_files": 50,
+    "delivery_exclusions": [
+      "derived_data/",
+      "__pycache__/",
+      "delivery_manifest.csv",
+      "validation_summary.json"
+    ],
+    "failures": []
+  }
+}
