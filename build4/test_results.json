@@ -1,0 +1,141 @@
+{
+  "overall_automated_status": "PASS",
+  "scope": "仅生产构建、探针及临时目录测试；未执行真实安装补丁、真实回滚、TSF 注册或 UI 打字验收",
+  "production_build": {
+    "status": "PASS",
+    "configuration": "x64 Release",
+    "production_flag": "CXXIME_PRODUCTION_BUILD=ON",
+    "machine": "AMD64 (0x8664)",
+    "file_version": "1.7.4.0",
+    "server_sha256": "ffa6aec0ed3ea4283ef00d98442e2dbb13a3d7abe6d901a8a022a374271ed4d4",
+    "cxxime_data_dir_macro_present": false,
+    "development_workspace_path_embedded": false,
+    "delay_loaded_dependency": "onnxruntime.dll",
+    "runtime_files_checked": [
+      "onnxruntime.dll",
+      "onnxruntime_providers_shared.dll",
+      "DirectML.dll",
+      "laya/laya.feather.onnx",
+      "laya/tokenizer.json",
+      "laya/next_rows.json",
+      "laya/unified_vocab.json"
+    ]
+  },
+  "prediction_regression": {
+    "status": "PASS",
+    "chinese_contexts_matching_direct_ngram": 27,
+    "without_next_model_all_chinese_empty": true,
+    "english_original_flow_produced_candidates": true,
+    "english_outputs_identical_with_and_without_next_model": true,
+    "config_file_roundtrip_preserves_separate_paths_and_weights": true,
+    "ordinary_scoring_cases": 8,
+    "ordinary_scoring_vectors_distinguish_models": true,
+    "ordinary_scoring_amplified_weight_is_effective": true,
+    "ordinary_default_order_identical_with_and_without_next_model": true,
+    "captured_log_shows_both_ngram_paths": true,
+    "long_sentence_scope": "源码路径确认仍读取 State.ngram 与 model_sentence_ngram_weight；未宣称长句端到端 UI 测试"
+  },
+  "isolated_patch_tests": {
+    "powershell_version": "5.1.26100.9818",
+    "isolated_test_root": "C:\\Users\\SoSer\\Documents\\kimi\\workspace\\gram\\novel_gram_stage5\\tests\\临时 环境",
+    "real_installation_or_registry_touched": false,
+    "total": 10,
+    "passed": 10,
+    "failed": 0,
+    "results": [
+      {
+        "name": "首次应用、幂等、保留后续设置、回滚及再次应用",
+        "status": "PASS",
+        "detail": "EXE、模型、基础配置精确恢复、用户配置不变及两轮应用回滚均通过"
+      },
+      {
+        "name": "原配置无 laya 对象时回滚移除空对象",
+        "status": "PASS",
+        "detail": "原无 laya 的配置可应用并干净回滚"
+      },
+      {
+        "name": "原配置文件不存在时回滚删除补丁新建空配置",
+        "status": "PASS",
+        "detail": "空字节备份及原配置缺失回滚通过"
+      },
+      {
+        "name": "用户后来修改补丁字段时不强行覆盖",
+        "status": "PASS",
+        "detail": "用户配置中的两个同名字段未被覆盖，基础配置精确恢复"
+      },
+      {
+        "name": "模型缺失或哈希错误时拒绝且不改配置和服务端",
+        "status": "PASS",
+        "detail": "模型不存在和哈希错误两种拒绝路径通过"
+      },
+      {
+        "name": "目标文件版本不是 1.7.4 时拒绝应用",
+        "status": "PASS",
+        "detail": "非 1.7.4 文件版本已在任何写入前拒绝"
+      },
+      {
+        "name": "服务端被占用时原子失败且释放后可重试",
+        "status": "PASS",
+        "detail": "文件占用未造成半更新，释放后应用回滚成功"
+      },
+      {
+        "name": "同版本未知哈希模拟更新时回滚不覆盖 EXE",
+        "status": "PASS",
+        "detail": "同版本未知 EXE 和基础配置均未被旧文件覆盖"
+      },
+      {
+        "name": "新版文件模拟官方升级时回滚不覆盖 EXE",
+        "status": "PASS",
+        "detail": "新版 EXE 和基础配置均未被 1.7.4 备份覆盖"
+      },
+      {
+        "name": "配置被占用时恢复已替换服务端并可重试",
+        "status": "PASS",
+        "detail": "配置写入失败时服务端自动恢复，释放后应用回滚成功"
+      }
+    ]
+  },
+  "legacy_settings_full_replace_regression": {
+    "status": "PASS",
+    "apply_user_config_sha256_unchanged": true,
+    "config_store_probe": {
+      "base_config_bytes_unchanged_by_settings_save": true,
+      "base_contains_next_words_ngram": true,
+      "effective_model_sentence_ngram_weight": 3.0,
+      "effective_next_words": true,
+      "effective_next_words_ngram": "C:\\Users\\SoSer\\Documents\\kimi\\workspace\\gram\\novel_gram_stage5\\tests\\设置保存 环境\\用户 数据\\models\\guyan_16books.ngram",
+      "effective_ngram_weight": 1.0,
+      "effective_scoring_ngram": "ngram/zh.ngram",
+      "expected_next_words_ngram": "C:\\Users\\SoSer\\Documents\\kimi\\workspace\\gram\\novel_gram_stage5\\tests\\设置保存 环境\\用户 数据\\models\\guyan_16books.ngram",
+      "failures": 0,
+      "original_user_lacks_next_words_ngram": true,
+      "prepare_update_executed_build_effective_config": true,
+      "reload_executed_build_effective_config": true,
+      "replacement_user_lacks_next_words_ngram": true,
+      "status": "PASS",
+      "unrelated_setting_saved": true
+    },
+    "rollback_base_config_sha256_restored": true,
+    "rollback_server_sha256_restored": true,
+    "rollback_user_config_after_settings_save_unchanged": true,
+    "real_installation_or_registry_touched": false
+  },
+  "patch_revision": {
+    "config_target": "活动安装目录 data/default.json",
+    "user_config_modified_by_apply_or_rollback": false,
+    "base_config_backup": "guyan-ngram-patch/backup/data-default-before.json",
+    "server_rebuilt_for_this_fix": false
+  },
+  "ui_vectors": {
+    "count": 6,
+    "all_prefix_plus_commit_equals_context": true,
+    "all_expected_top5_match_production_probe": true,
+    "manual_ui_acceptance_completed": false
+  },
+  "source_patch": {
+    "path": "novel_gram_stage5/patches/zhiyi_ngram_only_stage5.patch",
+    "sha256": "725fa564ae5ddc3dcbf526da5f1ca030020015aa00d38a558139118de62550df",
+    "tracked_files": 10,
+    "reverse_apply_check": "PASS"
+  }
+}
