@@ -1,0 +1,73 @@
+{
+  "status": "PASS",
+  "checks": {
+    "required_files": [
+      "corpus_inventory.csv",
+      "sample_manifest.csv",
+      "tokenizer_comparison.csv",
+      "tokenizer_cases.md",
+      "boundary_experiment.md",
+      "sample_unigram.csv",
+      "sample_bigram.csv",
+      "stage1_report.md"
+    ],
+    "python_scripts": [
+      "scripts/compare_tokenizers.py",
+      "scripts/gram_stats.py",
+      "scripts/inspect_corpus.py",
+      "scripts/sample_corpus.py",
+      "scripts/tokenize_samples.py",
+      "scripts/validate_delivery.py",
+      "scripts/validate_samples.py",
+      "scripts/validate_statistics.py"
+    ],
+    "statistics_rows": {
+      "sample_unigram.csv": 72305,
+      "sample_bigram.csv": 335719
+    },
+    "tokenizer_cases": 100,
+    "source_hashes_verified": 32,
+    "source_commit": "f60fa471a0a1876f14f1c0c3fffac979828d3551",
+    "source_git_status": "",
+    "validate_samples": {
+      "command": [
+        "C:\\Users\\SoSer\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\runtime\\python\\.venv\\Scripts\\python.exe",
+        "scripts/validate_samples.py"
+      ],
+      "returncode": 0,
+      "output": "PASS：16本书，每本7个样本，共112个；CJK=92993；切片一致且书内无重叠。"
+    },
+    "validate_statistics": {
+      "command": [
+        "C:\\Users\\SoSer\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\runtime\\python\\.venv\\Scripts\\python.exe",
+        "scripts/validate_statistics.py"
+      ],
+      "returncode": 0,
+      "output": "PASS：字符保持、双工具同片段、unigram/bigram计数守恒、键唯一、边界关系、100案例及源文件冻结均通过。\nunigram={'jieba': 57219, 'hanlp': 65637}；bigram={\"hanlp/A\": 62656, \"hanlp/B\": 62429, \"hanlp/C\": 63849, \"jieba/A\": 54238, \"jieba/B\": 54011, \"jieba/C\": 55431}"
+    },
+    "compileall": {
+      "command": [
+        "C:\\Users\\SoSer\\AppData\\Roaming\\kimi-desktop\\daimon-share\\daimon\\runtime\\python\\.venv\\Scripts\\python.exe",
+        "-m",
+        "compileall",
+        "-q",
+        "scripts"
+      ],
+      "returncode": 0,
+      "output": ""
+    },
+    "delivery_manifest": {
+      "path": "delivery_manifest.csv",
+      "files": 144,
+      "sha256": "0dcb222be667547c592636976ee905263cfb45f31063646ba5b6b6acff210285",
+      "excluded": [
+        ".venv/",
+        "source_repo/",
+        "__pycache__/",
+        "delivery_manifest.csv",
+        "validation_summary.json"
+      ]
+    }
+  },
+  "failures": []
+}
