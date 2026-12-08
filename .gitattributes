@@ -1,3 +1,5 @@
 first/vocabulary_candidates.csv filter=lfs diff=lfs merge=lfs -text
 first/unigram_by_book.csv filter=lfs diff=lfs merge=lfs -text
 first/bigram_by_book.csv filter=lfs diff=lfs merge=lfs -text
+build1/models/*.ngram -text
+build1/patches/*.patch -text

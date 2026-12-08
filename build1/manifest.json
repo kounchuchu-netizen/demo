@@ -1,0 +1,114 @@
+{
+  "format": "guyan-stage3-delivery-manifest-v1",
+  "root": "guyan_ngram_stage3",
+  "file_count": 21,
+  "total_bytes": 50976488,
+  "manifest_self_excluded": true,
+  "files": [
+    {
+      "path": "models/guyan_16books.ngram",
+      "size_bytes": 50883976,
+      "sha256": "89bd816f1f16eb50a9f2d86d64769dcc0e46540cbb648ebf6f99de1279981a81"
+    },
+    {
+      "path": "models/guyan_16books.ngram.json",
+      "size_bytes": 974,
+      "sha256": "42d06e1e87d1a2afa73d931178b8a28d03a931b3930996fd03a89a70a9bb4a65"
+    },
+    {
+      "path": "models/guyan_16books.ngram.validation.json",
+      "size_bytes": 967,
+      "sha256": "9e3c7bbb5f06471f7047f196131cac4332ccbf1529283712ac49cd773aaf26c0"
+    },
+    {
+      "path": "patches/zhiyi_ngram_only.patch",
+      "size_bytes": 20036,
+      "sha256": "fae43d1ef4186a5978badb7b6eb6e8082524cb4a9e78e26e03c6cc575e289b97"
+    },
+    {
+      "path": "predictions/guyan_16books_predictions.json",
+      "size_bytes": 8500,
+      "sha256": "5dedad65fc20590a282e129f9adca2cf208c4d8746a883943dfb09cc81834805"
+    },
+    {
+      "path": "predictions/sample_2books_predictions.json",
+      "size_bytes": 8421,
+      "sha256": "61cd1ac1a719fa6ccac2cd0e411ff4583ca22bb4a52c16e115a1705c004a0550"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 7096,
+      "sha256": "458a64056860eafae7b2b49ca4cebfa500a69aa90d7b33fa408254f1bed45d47"
+    },
+    {
+      "path": "scripts/build_kenlm.cmd",
+      "size_bytes": 1312,
+      "sha256": "56b30ecd769fa28a626d1f1a0d27cd8c4dd2e7b7232cad11edfd0e0d6ed94ed9"
+    },
+    {
+      "path": "scripts/build_ngram_probe.cmd",
+      "size_bytes": 845,
+      "sha256": "70800c81b84e99ea8c9d18f1a860baf2c48d76b58c53ddb5c986ab044bcf8009"
+    },
+    {
+      "path": "scripts/convert_arpa.py",
+      "size_bytes": 12784,
+      "sha256": "c195684eb98231d3fdb8d30927e9b33082f67ac070f181f5480e99a62ffc2a23"
+    },
+    {
+      "path": "scripts/make_delivery_manifest.py",
+      "size_bytes": 1489,
+      "sha256": "959b5fb466e96df9e127f5be54a1c61d7442f4165c2bec707ae454b0efdbfb9e"
+    },
+    {
+      "path": "scripts/prepare_token_corpus.py",
+      "size_bytes": 3387,
+      "sha256": "144b1cc62b53e6d2706f44bab07e9928f9c945632f41a767ef0a0ad06e6b50be"
+    },
+    {
+      "path": "scripts/select_backoff_case.py",
+      "size_bytes": 2831,
+      "sha256": "69f157d63820139bbc417b2fa5907ff599abc550e59721d0fee905fcbc73d454"
+    },
+    {
+      "path": "scripts/train_kenlm.cmd",
+      "size_bytes": 679,
+      "sha256": "3560ce56c97d53618485d455042fd743c96c94e2d03c3f6fc8dd09af00b51ef4"
+    },
+    {
+      "path": "scripts/validate_ngram.py",
+      "size_bytes": 6426,
+      "sha256": "dbd4f389210287caca902b0bac43ecf708994784f4c2db9abb5286c1d2a28e7b"
+    },
+    {
+      "path": "scripts/verify_delivery_manifest.py",
+      "size_bytes": 1908,
+      "sha256": "23fa281547040d7c543af25820e512441ede5b7cfd216c29313899a79ac7162c"
+    },
+    {
+      "path": "tests/full_backoff_case.json",
+      "size_bytes": 261,
+      "sha256": "035e0664a33a7e6b0c1260ebacc126da37131b17d111807bbef83604a9c9a0ff"
+    },
+    {
+      "path": "tests/ngram_probe.cpp",
+      "size_bytes": 4642,
+      "sha256": "940f7d4fba996b4ed2309cd3c40cd518a5de8cf76e9f536a441be5ee15b7ce0b"
+    },
+    {
+      "path": "validation/corpus_full_16books.json",
+      "size_bytes": 5848,
+      "sha256": "ecdc484ef6daf40b23e90477827b1980516ce69151edae243539e689bbe13228"
+    },
+    {
+      "path": "validation/sample_2books.ngram.validation.json",
+      "size_bytes": 921,
+      "sha256": "f9a3b14711866b9e5a8b44325fc37622a039b3bc3f27330c82c801c78fa430b3"
+    },
+    {
+      "path": "validation/stage3_validation.json",
+      "size_bytes": 3185,
+      "sha256": "38f6b089894399759d7164e2d786f7bcd3cb034243e99a28e62226d03ee72e28"
+    }
+  ]
+}
