@@ -1,0 +1,62 @@
+{
+  "format": 1,
+  "target_version": "1.7.4",
+  "baseline_commit": "4de2821aa1c360ccb0d2e2e1cbeb8971f22fe03b",
+  "build_type": "Release",
+  "architecture": "AMD64",
+  "production_build": true,
+  "patch_server_sha256": "ffa6aec0ed3ea4283ef00d98442e2dbb13a3d7abe6d901a8a022a374271ed4d4",
+  "model_filename": "guyan_16books.ngram",
+  "model_sha256": "89bd816f1f16eb50a9f2d86d64769dcc0e46540cbb648ebf6f99de1279981a81",
+  "files": {
+    "README.md": {
+      "sha256": "2862d08405b115cae21b8c42dcdbbc220bcf113c16844bc2117d8bfe121786f7",
+      "bytes": 7049
+    },
+    "apply.ps1": {
+      "sha256": "13dfafdb5d9ae18f8224c83dfd629f9188cf48ba390494bd0d7fcf9b7fcf5860",
+      "bytes": 8853
+    },
+    "manual_acceptance.md": {
+      "sha256": "3a760a003ccaca68df0476f534087a5ea66104213807868d5462f67780e52af7",
+      "bytes": 3628
+    },
+    "patch_common.psm1": {
+      "sha256": "c2dd36cf90615870e8e00068f169332938346c6c1e0d9d699627186b82b52d64",
+      "bytes": 14718
+    },
+    "rollback.ps1": {
+      "sha256": "a3224afb0329e69bd2868f18d9bded3c72861955870f6fd688553fc03c68276e",
+      "bytes": 9547
+    },
+    "test_results.json": {
+      "sha256": "a7ffc6a15198ca639e814e60a85576c78b20a816417d5994ed328469b558b663",
+      "bytes": 6083
+    },
+    "test_results.md": {
+      "sha256": "6a52052a161e467095176aa4fbe5b9a0e990f178c0c81a18c16589beaa3b573d",
+      "bytes": 3331
+    },
+    "ui_test_vectors.json": {
+      "sha256": "0a1049be14e4d393d1cacdb2a7df6f786a095be8b554b3b85cdc93aa56f7f5b5",
+      "bytes": 3092
+    },
+    "ui_test_vectors.md": {
+      "sha256": "47c997da8537f89c02228a827d27a96e7f92a0105d054f7917714ef78abba8d4",
+      "bytes": 1813
+    },
+    "zhiyi-server.exe": {
+      "sha256": "ffa6aec0ed3ea4283ef00d98442e2dbb13a3d7abe6d901a8a022a374271ed4d4",
+      "bytes": 3236864
+    }
+  },
+  "source_patch": {
+    "path": "novel_gram_stage5/patches/zhiyi_ngram_only_stage5.patch",
+    "sha256": "725fa564ae5ddc3dcbf526da5f1ca030020015aa00d38a558139118de62550df"
+  },
+  "patch_revision": 2,
+  "config_target": "install_directory/data/default.json",
+  "user_config_write": false,
+  "base_config_backup": "data-default-before.json",
+  "server_rebuilt_for_revision_2": false
+}

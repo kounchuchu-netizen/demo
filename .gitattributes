@@ -5,3 +5,4 @@ build1/models/*.ngram -text
 build1/patches/*.patch -text
 build2/** -text
 build3/** -text
+build4/** -text
