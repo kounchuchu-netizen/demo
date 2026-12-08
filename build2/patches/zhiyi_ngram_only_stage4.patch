@@ -1,0 +1,269 @@
+diff --git a/docs/next-words.md b/docs/next-words.md
+index df7eb7e..e9448a4 100644
+--- a/docs/next-words.md
++++ b/docs/next-words.md
+@@ -23,13 +23,13 @@
+ 
+ ## 联想词从哪里来
+ 
+-模型是知意 zhen-feather-1127：8 层、宽 256 的小模型，选词、组句和一个 4 层的续写解码器都在里面，三者共用一张 n-gram 表。整个模型是一个 ONNX 文件（`laya.feather.onnx`，约 40 MB）：上文模式算出上文的缓存和解码器读的键值，按键模式给候选打分、组句，`is_step` 打开时是解码器的一步（每次写一个词元，32k 个词元里选）；`next_rows.json` 记着每个词元的文字、字数，以及中文、英文能写哪些词元。选词时上文已经算过一次，联想直接用这份结果，再做一次束搜索：
++中文联想只读取 `laya.ngram` 指向的词语 Ngram，不调用神经续写解码器，也不把神经模型结果与 Ngram 混合。上文保留最后 12 个字符，按模型词表动态切分，并保留多个切分状态的概率加权。
+ 
+-- 中文：解码器给出一页词，加上词语 n-gram ng1017 推荐的前 10 个词（由解码器打分），按 ln P_模型 + 0.75 × ln P_n-gram 排序。
+-- 英文：只用解码器。
+-- 最多“每页候选数”个词；模型概率低于 1% 的词不显示（中文时 n-gram 自己推荐的词保留），所以一页可能少几个。
++中文候选只能来自这些切分状态实际上下文中的 bigram/trigram 后继；允许用低阶概率为已有候选评分，但不加入全局 Top unigram。输出限 1–6 个汉字，排除特殊符号和未知词；没有上下文后继时返回空，一页不保证凑满。即使中文上下文包含英文字母，也不会回退到神经预测。
+ 
+-预测在提交后的后台线程里算，不耽误打字：CPU 4 线程上中文约 32 ms（90% 在 44 ms 以内）、英文约 15 ms。算好之前又按了键，这次的结果就丢掉。
++英文及其他语言保留原有 `NextWords::predict_mixed()` 流程、`next_rows.json` 和续写解码器设置，不受中文纯 Ngram 分支影响。
++
++预测在提交后的后台线程里算，不耽误打字。算好之前又按了键，这次的结果就丢掉。
+ 
+ 测试集（每种语言 1000 行，提交后真正打的下一个词，每页 10 个）：中文第一个就是它 12.9%、一页里有它 28.8%，平均一页 7.8 个词；英文 20.9% / 45.9%，平均 8.3 个词。
+ 
+@@ -39,10 +39,10 @@
+ 
+ ## 设置项
+ 
+-见[设置说明](settings-guide.md)：`laya.next_words`、`laya.next_min_probability`、`laya.next_ngram_weight`、`laya.next_ngram_pool`、`laya.next_beam`。
++见[设置说明](settings-guide.md)：`laya.next_words`、`laya.ngram`。中文纯 Ngram 分支不读取混合参数；`laya.next_min_probability`、`laya.next_ngram_weight`、`laya.next_ngram_pool`、`laya.next_beam` 为原生流程保留并保持旧配置兼容。
+ 
+ ## 实现
+ 
+-- 模型与搜索：`engine/src/laya/reranker.h`（一图的 `next_context` / `next_step`）、`engine/src/laya/next_words.h`（束搜索、n-gram 混排、阈值），`engine/src/laya/ngram.h`（`Ngram::next_words`）。
++- 模型与搜索：`engine/src/laya/ngram.h`（中文动态切分、实际后继候选与 `Ngram::next_words`）、`engine/src/laya/next_words.h`（其他语言的原生续写解码器流程）、`engine/src/laya_rerank.cc`（按 `lang` 分支）。
+ - 服务端：`server/src/session_manager.cc`（提交后请求联想、数字选词、Esc 和其他键关闭），`server/src/next_words_worker.h`（后台线程）。算好后像长拼音组句一样通知客户端重新取候选（`UiCommandType::kRefreshCandidates`）。
+ - 客户端：声明 `kClientCapabilityNextWords` 的 TSF 才会收到联想；回包的 `predicting` 为 1 时，候选窗在光标处显示、没有组字（`TextService::_show_next_words`）。更新后还在用旧版 DLL 的程序不会收到联想，按键照旧。
+diff --git a/docs/settings-guide.md b/docs/settings-guide.md
+index a830625..194c7ed 100644
+--- a/docs/settings-guide.md
++++ b/docs/settings-guide.md
+@@ -312,11 +312,11 @@ an=ang 时，`zan` 仍会出“张”；wang=huang 不和其他组叠加。模
+ | `laya.threads` | 4 | 推理线程数（CPU） |
+ | `laya.cache` | true | 把模型权重按本机 CPU 打包后的副本和分词器的紧凑镜像存在 `%LOCALAPPDATA%\zhiyi\laya-cache`（首次启动生成，约 140 MB），以后启动直接映射，服务端少占约 100 MB 内存、少花约 0.8 s；false = 每次启动在内存里打包和解析，不写缓存 |
+ | `laya.context_cache` | true | 模型目录里有一图（`laya.feather.onnx`、`laya.one.w4.onnx`、`laya.one.next.slim.onnx`、`laya.one.fused.int8g.onnx` 或 `laya.one.int8g.onnx`，带上文的 KV 缓存）时，CPU 上用它代替整图：上文只算一次，之后每次按键只算已打的拼音和候选；false = 每次按键用整图连上文一起重算。显卡上总用整图 |
+-| `laya.next_words` | true | 提交一个词后显示联想（[联想](next-words.md)）；模型没有续写解码器时不起作用 |
+-| `laya.next_min_probability` | 0.01 | 联想词的模型概率低于它就不显示（中文时 n-gram 自己推荐的词保留），一页可能少于每页候选数 |
+-| `laya.next_ngram_weight` | 0.75 | 中文联想：排序分数 = ln P_模型 + 权重 × ln P_n-gram；0 = 只用模型 |
+-| `laya.next_ngram_pool` | 10 | 中文联想：取 n-gram 推荐的前几个词交给模型打分后混排 |
+-| `laya.next_beam` | 12 | 联想的束搜索宽度 |
++| `laya.next_words` | true | 提交一个词后显示联想（[联想](next-words.md)）；中文只用 `laya.ngram` 的实际上下文后继，其他语言保留原生续写解码器流程 |
++| `laya.next_min_probability` | 0.01 | 原生续写解码器联想的概率阈值；中文纯 Ngram 分支不使用 |
++| `laya.next_ngram_weight` | 0.75 | 原生混合路径的 Ngram 权重（保留旧配置兼容）；中文纯 Ngram 分支不使用 |
++| `laya.next_ngram_pool` | 10 | 原生混合路径的 Ngram 候选数（保留旧配置兼容）；中文纯 Ngram 分支不使用 |
++| `laya.next_beam` | 12 | 原生续写解码器的束搜索宽度；中文纯 Ngram 分支不使用 |
+ | `laya.max_candidates` | 0 | 模型查看的前几个候选（其中覆盖全部输入的参与比较）；0 = 每页候选数的 2 倍 |
+ | `laya.rank_prior_weight` / `laya.english_rank_prior_weight` | 0 / 0.2 | 引擎排位先验的权重（模型分数加上 权重 × log P(正确词排第 r 位)）；0 = 只看模型 |
+ | `laya.sentence_score_weight` / `laya.sentence_min_chars` | 1.0 / 4 | 长句：没有词典词覆盖全部输入、引擎组出的整句至少这么多字时，模型分数加上 权重 × 引擎整句分数（ln）；0 = 只看模型 |
+diff --git a/engine/include/cxxime/config.h b/engine/include/cxxime/config.h
+index 026cf38..c52697d 100644
+--- a/engine/include/cxxime/config.h
++++ b/engine/include/cxxime/config.h
+@@ -242,14 +242,10 @@ struct Config {
+         // whole graph (onnx) reads the context again on every key - when it is there (installs
+         // have only the one graph, which then runs anyway).
+         bool context_cache = true;
+-        // Next words (联想, docs/next-words.md): after a word is committed, the words most likely to
+-        // follow, as a page of candidates (digits pick one, Ctrl+digit types its translation in
+-        // learning mode, the page goes on after each pick). The model's next-word decoder (a one
+-        // graph with is_step, laya/next_words.h): at most page_size words, beam next_beam; in
+-        // Chinese mode with the word n-gram's next_ngram_pool next words mixed in (ln P_decoder +
+-        // next_ngram_weight * ln P_ngram; dev/flashnext_ime: pool 10, weight 0.75 on the dev rows);
+-        // a word the decoder gives less than next_min_probability is not shown (the n-gram's own
+-        // words stay), so the page may be shorter. Only a model with the decoder.
++        // Next words (联想, docs/next-words.md): Chinese commits use only the configured word
++        // n-gram's actual successors; other languages keep the original NextWords::predict_mixed
++        // path and its decoder settings below. Digits pick a word, Ctrl+digit types its translation
++        // in learning mode. Chinese has no neural or global-unigram fallback and may return empty.
+         bool next_words = true;
+         double next_min_probability = 0.01;
+         double next_ngram_weight = 0.75;
+diff --git a/engine/include/cxxime/laya_rerank.h b/engine/include/cxxime/laya_rerank.h
+index f559d0c..541c8b4 100644
+--- a/engine/include/cxxime/laya_rerank.h
++++ b/engine/include/cxxime/laya_rerank.h
+@@ -103,14 +103,13 @@ public:
+                                          const std::vector<std::string>& texts)>;
+     void set_capture(CaptureFn capture);
+ 
+-    // Next words (联想, config.laya.next_words): after a commit, the words most likely to follow
+-    // `context` in `lang` ("zh" in Chinese mode, with the word n-gram; "en" in English mode), at most
+-    // k, best first, those below config.laya.next_min_probability left out (laya/next_words.h).
+-    // Blocks for the model: call it off the key path. Empty when the model has no next-word
+-    // decoder, is not loaded yet, or does not write `lang`.
++    // Next words (联想, config.laya.next_words): Chinese uses only actual bigram/trigram successors
++    // in the configured word n-gram; other languages retain the original NextWords::predict_mixed
++    // decoder path and settings. At most k, best first. Blocks for model loading: call it off the
++    // key path. Empty when the required model component is not loaded or `lang` is unsupported.
+     std::vector<std::string> next_words(const Config& config, const std::string& context, const std::string& lang,
+                                         size_t k);
+-    bool has_next_words() const;  // the loaded model has the decoder
++    bool has_next_words() const;  // the configured n-gram or the original decoder is loaded
+     // Starts loading the model in the background (no-op when already loaded or loading).
+     void preload(const Config& config);
+ 
+diff --git a/engine/src/laya/ngram.cpp b/engine/src/laya/ngram.cpp
+index 7b2188f..6c90f48 100644
+--- a/engine/src/laya/ngram.cpp
++++ b/engine/src/laya/ngram.cpp
+@@ -190,20 +190,12 @@ bool Ngram::next_word_text(int64_t w) const {
+     i += 3;
+     ++chars;
+   }
+-  return chars >= 2 && chars <= 6;
++  return chars >= 1 && chars <= 6;
+ }
+ 
+ std::vector<std::pair<std::string, double>> Ngram::next_words(const std::string& context, size_t k) const {
+   std::vector<std::pair<std::string, double>> out;
+   if (!words_ || k == 0) return out;
+-  std::call_once(unigrams_once_, [this] {
+-    for (int64_t w = 0; w < static_cast<int64_t>(n1_); ++w)
+-      if (w != unk_ && next_word_text(w)) top_unigrams_.push_back(w);
+-    const size_t keep = (std::min)(top_unigrams_.size(), kNextUnigrams);
+-    std::partial_sort(top_unigrams_.begin(), top_unigrams_.begin() + static_cast<std::ptrdiff_t>(keep),
+-                      top_unigrams_.end(), [this](int64_t a, int64_t b) { return p1_[a] > p1_[b]; });
+-    top_unigrams_.resize(keep);
+-  });
+   const size_t nl = context.find_last_of("\r\n");
+   std::vector<std::string> ctx = utf8_chars(nl == std::string::npos ? context : context.substr(nl + 1));
+   if (ctx.size() > kContextChars) ctx.erase(ctx.begin(), ctx.end() - static_cast<std::ptrdiff_t>(kContextChars));
+@@ -213,7 +205,7 @@ std::vector<std::pair<std::string, double>> Ngram::next_words(const std::string&
+   if (top.size() > kNextStates) top.resize(kNextStates);
+   if (top.empty()) return out;
+   const double base = top.front().score;
+-  std::vector<int64_t> cand(top_unigrams_);
++  std::vector<int64_t> cand;
+   for (const State& st : top) {
+     if (st.v >= 0) {
+       for (uint32_t j = bi_start_[st.v]; j < bi_start_[st.v + 1]; ++j) cand.push_back(bi_w_[j]);
+diff --git a/engine/src/laya/ngram.h b/engine/src/laya/ngram.h
+index 3daaa77..11c1ec0 100644
+--- a/engine/src/laya/ngram.h
++++ b/engine/src/laya/ngram.h
+@@ -1,7 +1,7 @@
+ // Copyright (c) 2026 Zhiyi IME Contributors. GPL-3.0-only.
+ // A word trigram language model next to the word choice (laya_rerank.cc): ln P(candidate | the
+ // text before it), the candidate split into the model's words as the model likes best. The file
+-// (.ngram, written by bench/ngram_prune.py from an ARPA model) is mapped, not read onto the heap:
++// (.ngram, converted from an ARPA model) is mapped, not read onto the heap:
+ //
+ //   char[8] "ZYNGRAM1"; u32 n1, n2, n3, 0                  (little endian, arrays 8-byte aligned)
+ //   u32 word_off[n1 + 1]; u8 words[]       the words' UTF-8, sorted bytewise (id = rank)
+@@ -12,7 +12,6 @@
+ // Backoff as ARPA has it; no <s> (a text starts from no history).
+ #pragma once
+ 
+-#include <mutex>
+ #include <utility>
+ 
+ #include <cstddef>
+@@ -43,13 +42,11 @@ class Ngram {
+   std::vector<double> score(const std::string& context, const std::vector<std::string>& texts) const;
+ 
+   // The k most likely next words after `context` (its last line's last kContextChars characters):
+-  // from its best kNextStates states, every word with a trigram (u, v, w) or bigram (v, w) entry
+-  // and the kNextUnigrams most likely words, each scored by P(w | u, v) summed over the states
+-  // (weighted by their probability against the best), best first, with ln P. Only words of 2-6
+-  // Han characters (U+4E00..U+9FFF): bench next_word/next_eval.py NgramNext.predict, the next-word
+-  // decoder's n-gram pool.
++  // from its best kNextStates states, only words with a trigram (u, v, w) or bigram (v, w) entry,
++  // each scored by P(w | u, v) summed over the states (weighted by their probability against the
++  // best), best first, with ln P. Probability backoff never adds candidates. Only words of 1-6
++  // Han characters (U+4E00..U+9FFF); no global-unigram fallback.
+   static constexpr size_t kNextStates = 4;
+-  static constexpr size_t kNextUnigrams = 3000;
+   std::vector<std::pair<std::string, double>> next_words(const std::string& context, size_t k) const;
+ 
+   // The word's id, -1 for none.
+@@ -70,9 +67,7 @@ class Ngram {
+   std::string_view word_text(int64_t w) const {
+     return std::string_view(words_ + word_off_[w], word_off_[w + 1] - word_off_[w]);
+   }
+-  bool next_word_text(int64_t w) const;  // 2-6 Han characters
+-  mutable std::once_flag unigrams_once_;
+-  mutable std::vector<int64_t> top_unigrams_;  // next_words: the kNextUnigrams most likely such words
++  bool next_word_text(int64_t w) const;  // 1-6 Han characters
+ 
+   cxxime::MappedFile file_;
+   uint32_t n1_ = 0, n2_ = 0, n3_ = 0;
+diff --git a/engine/src/laya_rerank.cc b/engine/src/laya_rerank.cc
+index 36320d3..eb7032c 100644
+--- a/engine/src/laya_rerank.cc
++++ b/engine/src/laya_rerank.cc
+@@ -1144,7 +1144,7 @@ bool LayaRerank::apply_english(const Config& config, const std::string& context,
+ bool LayaRerank::has_next_words() const {
+     State& s = state();
+     std::lock_guard<std::mutex> lk(s.mu);
+-    return s.next != nullptr;
++    return (s.ngram && s.ngram->is_open()) || s.next != nullptr;
+ }
+ 
+ std::vector<std::string> LayaRerank::next_words(const Config& config, const std::string& context,
+@@ -1159,20 +1159,30 @@ std::vector<std::string> LayaRerank::next_words(const Config& config, const std:
+         next = s.next;
+         ngram = s.ngram;
+     }
+-    if (!model || !next || k == 0 || !next->has_language(lang)) return {};
+-    const auto& lc = config.laya;
+-    std::vector<laya::NextWord> words;
++    if (!model || k == 0) return {};
+     try {
+-        words = next->predict_mixed(context, lang, k, static_cast<size_t>((std::max)(1, lc.next_beam)), ngram.get(),
+-                                    lc.next_ngram_weight, k, static_cast<size_t>((std::max)(0, lc.next_ngram_pool)),
+-                                    lc.next_min_probability);
++        if (lang == "zh") {
++            if (!ngram || !ngram->is_open()) return {};
++            const auto words = ngram->next_words(context, k);
++            std::vector<std::string> out;
++            out.reserve(words.size());
++            for (const auto& w : words) out.push_back(w.first);
++            return out;
++        }
++        if (!next || !next->has_language(lang)) return {};
++        const auto& lc = config.laya;
++        const auto words = next->predict_mixed(context, lang, k, static_cast<size_t>((std::max)(1, lc.next_beam)),
++                                               ngram.get(), lc.next_ngram_weight, k,
++                                               static_cast<size_t>((std::max)(0, lc.next_ngram_pool)),
++                                               lc.next_min_probability);
++        std::vector<std::string> out;
++        out.reserve(words.size());
++        for (const auto& w : words) out.push_back(w.text);
++        return out;
+     } catch (const std::exception& e) {
+         laya_log(L"next words failed: " + laya::utf8_to_wide(e.what()));
+         return {};
+     }
+-    std::vector<std::string> out;
+-    for (auto& w : words) out.push_back(std::move(w.text));
+-    return out;
+ }
+ 
+ }  // namespace cxxime
+diff --git a/server/src/session_manager.cc b/server/src/session_manager.cc
+index 6bb28c7..3234171 100644
+--- a/server/src/session_manager.cc
++++ b/server/src/session_manager.cc
+@@ -2370,7 +2370,8 @@ void SessionManager::schedule_next_words(uint32_t id, SessionEntry& entry, const
+         std::lock_guard<std::mutex> lock(continuation_mutex_);
+         has_source = static_cast<bool>(next_words_source_);
+     }
+-    if (!has_source && !cxxime::LayaRerank::instance().has_next_words()) return note("the model has no decoder");
++    if (!has_source && !cxxime::LayaRerank::instance().has_next_words())
++        return note("neither the n-gram nor the decoder is loaded");
+     entry.next_lang = lang;
+     NextWordsWorker::Request request;
+     request.generation = entry.next_generation;
+diff --git a/server/src/session_manager.h b/server/src/session_manager.h
+index 48d6ebe..221a62a 100644
+--- a/server/src/session_manager.h
++++ b/server/src/session_manager.h
+@@ -352,7 +352,7 @@ private:
+     void schedule_continuation(uint32_t id, SessionEntry& entry);
+     void continuation_done(uint32_t id, const std::string& key);
+     // Next words: after a word was committed in `lang`, asks for the words that may follow
+-    // (clients with kClientCapabilityNextWords, a model with the decoder, laya.next_words on).
++    // (clients with kClientCapabilityNextWords, the n-gram or decoder loaded, laya.next_words on).
+     void schedule_next_words(uint32_t id, SessionEntry& entry, const std::string& lang);
+     void next_words_done(uint32_t id, uint64_t generation, std::vector<std::string> words);
+     // Types next word `index` (or its translation) from the page shown; the next page follows.

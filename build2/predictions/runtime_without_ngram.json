@@ -1,0 +1,89 @@
+{
+  "english": [
+    {
+      "context": "I am",
+      "runtime_en": [
+        "not",
+        "an",
+        "going",
+        "looking",
+        "the"
+      ]
+    },
+    {
+      "context": "hello",
+      "runtime_en": [
+        "you",
+        "the",
+        "is",
+        "to",
+        "and"
+      ]
+    },
+    {
+      "context": "this is",
+      "runtime_en": [
+        "the",
+        "an",
+        "one",
+        "not",
+        "what"
+      ]
+    }
+  ],
+  "english_original_flow_produced_candidates": true,
+  "failures": 0,
+  "has_next_words": true,
+  "model_dir": "C:/Users/SoSer/Documents/kimi/workspace/gram/novel_gram_stage4/upstream/zhiyi_ime/build/server/laya",
+  "model_failed": false,
+  "model_ready": true,
+  "model_sentence_ngram_weight": 0.0,
+  "ngram": "",
+  "ngram_ready": false,
+  "ngram_weight": 0.0,
+  "onnx": "laya.feather.onnx",
+  "predictions": [
+    {
+      "context": "他",
+      "id": "pronoun_he",
+      "runtime_zh": []
+    },
+    {
+      "context": "低声",
+      "id": "action_low_voice",
+      "runtime_zh": []
+    },
+    {
+      "context": "点了点头",
+      "id": "action_nod",
+      "runtime_zh": []
+    },
+    {
+      "context": "姑娘",
+      "id": "title_girl",
+      "runtime_zh": []
+    },
+    {
+      "context": "已经",
+      "id": "function_already",
+      "runtime_zh": []
+    },
+    {
+      "context": "阿弥陀佛",
+      "id": "fixed_expression",
+      "runtime_zh": []
+    },
+    {
+      "context": "龘",
+      "id": "negative_unknown",
+      "runtime_zh": []
+    },
+    {
+      "context": "他abc",
+      "id": "mixed_chinese_mode",
+      "runtime_zh": []
+    }
+  ],
+  "require_ngram": false,
+  "status": "PASS"
+}

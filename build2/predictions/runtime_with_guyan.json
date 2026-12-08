@@ -1,0 +1,320 @@
+{
+  "english": [
+    {
+      "context": "I am",
+      "runtime_en": [
+        "not",
+        "an",
+        "going",
+        "looking",
+        "the"
+      ]
+    },
+    {
+      "context": "hello",
+      "runtime_en": [
+        "you",
+        "the",
+        "is",
+        "to",
+        "and"
+      ]
+    },
+    {
+      "context": "this is",
+      "runtime_en": [
+        "the",
+        "an",
+        "one",
+        "not",
+        "what"
+      ]
+    }
+  ],
+  "english_original_flow_produced_candidates": true,
+  "failures": 0,
+  "has_next_words": true,
+  "model_dir": "C:/Users/SoSer/Documents/kimi/workspace/gram/novel_gram_stage4/upstream/zhiyi_ime/build/server/laya",
+  "model_failed": false,
+  "model_ready": true,
+  "model_sentence_ngram_weight": 0.0,
+  "ngram": "C:/Users/SoSer/Documents/kimi/workspace/gram/novel_gram_stage3/deliverable/guyan_ngram_stage3/models/guyan_16books.ngram",
+  "ngram_ready": true,
+  "ngram_weight": 0.0,
+  "onnx": "laya.feather.onnx",
+  "predictions": [
+    {
+      "context": "他",
+      "direct_ngram": [
+        "的",
+        "也",
+        "是",
+        "在",
+        "就"
+      ],
+      "id": "pronoun_he",
+      "matches_direct_ngram": true,
+      "runtime_zh": [
+        "的",
+        "也",
+        "是",
+        "在",
+        "就"
+      ],
+      "scores": [
+        {
+          "ln_p": -3.0210186254272466,
+          "word": "的"
+        },
+        {
+          "ln_p": -4.045264240523719,
+          "word": "也"
+        },
+        {
+          "ln_p": -4.401670233921723,
+          "word": "是"
+        },
+        {
+          "ln_p": -4.537711638341781,
+          "word": "在"
+        },
+        {
+          "ln_p": -4.759200536447166,
+          "word": "就"
+        }
+      ]
+    },
+    {
+      "context": "低声",
+      "direct_ngram": [
+        "道",
+        "说",
+        "问",
+        "问道",
+        "对"
+      ],
+      "id": "action_low_voice",
+      "matches_direct_ngram": true,
+      "runtime_zh": [
+        "道",
+        "说",
+        "问",
+        "问道",
+        "对"
+      ],
+      "scores": [
+        {
+          "ln_p": -0.9129389300762919,
+          "word": "道"
+        },
+        {
+          "ln_p": -2.9659252887502836,
+          "word": "说"
+        },
+        {
+          "ln_p": -3.277359857146759,
+          "word": "问"
+        },
+        {
+          "ln_p": -3.5370750883400914,
+          "word": "问道"
+        },
+        {
+          "ln_p": -3.8192761711772096,
+          "word": "对"
+        }
+      ]
+    },
+    {
+      "context": "点了点头",
+      "direct_ngram": [
+        "道",
+        "我",
+        "又",
+        "那",
+        "你"
+      ],
+      "id": "action_nod",
+      "matches_direct_ngram": true,
+      "runtime_zh": [
+        "道",
+        "我",
+        "又",
+        "那",
+        "你"
+      ],
+      "scores": [
+        {
+          "ln_p": -2.5836621133484208,
+          "word": "道"
+        },
+        {
+          "ln_p": -3.278483456803145,
+          "word": "我"
+        },
+        {
+          "ln_p": -3.621398168186532,
+          "word": "又"
+        },
+        {
+          "ln_p": -3.7990388699692463,
+          "word": "那"
+        },
+        {
+          "ln_p": -3.89572947918405,
+          "word": "你"
+        }
+      ]
+    },
+    {
+      "context": "姑娘",
+      "direct_ngram": [
+        "的",
+        "也",
+        "是",
+        "你",
+        "在"
+      ],
+      "id": "title_girl",
+      "matches_direct_ngram": true,
+      "runtime_zh": [
+        "的",
+        "也",
+        "是",
+        "你",
+        "在"
+      ],
+      "scores": [
+        {
+          "ln_p": -3.3154745856751378,
+          "word": "的"
+        },
+        {
+          "ln_p": -4.203595082997624,
+          "word": "也"
+        },
+        {
+          "ln_p": -4.2958690534924635,
+          "word": "是"
+        },
+        {
+          "ln_p": -4.402548748852138,
+          "word": "你"
+        },
+        {
+          "ln_p": -4.571255547839837,
+          "word": "在"
+        }
+      ]
+    },
+    {
+      "context": "已经",
+      "direct_ngram": [
+        "被",
+        "是",
+        "在",
+        "有",
+        "到"
+      ],
+      "id": "function_already",
+      "matches_direct_ngram": true,
+      "runtime_zh": [
+        "被",
+        "是",
+        "在",
+        "有",
+        "到"
+      ],
+      "scores": [
+        {
+          "ln_p": -3.6405117039039645,
+          "word": "被"
+        },
+        {
+          "ln_p": -3.7169646477748226,
+          "word": "是"
+        },
+        {
+          "ln_p": -4.075618226234323,
+          "word": "在"
+        },
+        {
+          "ln_p": -4.299356786194885,
+          "word": "有"
+        },
+        {
+          "ln_p": -4.308351452306296,
+          "word": "到"
+        }
+      ]
+    },
+    {
+      "context": "阿弥陀佛",
+      "direct_ngram": [
+        "我",
+        "了",
+        "罪过",
+        "真是",
+        "的"
+      ],
+      "id": "fixed_expression",
+      "matches_direct_ngram": true,
+      "runtime_zh": [
+        "我",
+        "了",
+        "罪过",
+        "真是",
+        "的"
+      ],
+      "scores": [
+        {
+          "ln_p": -2.8748584198791884,
+          "word": "我"
+        },
+        {
+          "ln_p": -3.0929743508945853,
+          "word": "了"
+        },
+        {
+          "ln_p": -3.7090958112415797,
+          "word": "罪过"
+        },
+        {
+          "ln_p": -4.322968587767087,
+          "word": "真是"
+        },
+        {
+          "ln_p": -4.573688897615554,
+          "word": "的"
+        }
+      ]
+    },
+    {
+      "context": "龘",
+      "direct_ngram": [],
+      "id": "negative_unknown",
+      "matches_direct_ngram": true,
+      "runtime_zh": [],
+      "scores": []
+    },
+    {
+      "context": "他abc",
+      "direct_ngram": [
+        "的"
+      ],
+      "id": "mixed_chinese_mode",
+      "matches_direct_ngram": true,
+      "runtime_zh": [
+        "的"
+      ],
+      "scores": [
+        {
+          "ln_p": -3.571930097872111,
+          "word": "的"
+        }
+      ]
+    }
+  ],
+  "require_ngram": true,
+  "status": "PASS"
+}

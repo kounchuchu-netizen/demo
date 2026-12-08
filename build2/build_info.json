@@ -1,0 +1,81 @@
+{
+  "project": "zhiyi_ime",
+  "project_version": "1.7.4",
+  "source_baseline_commit": "4de2821aa1c360ccb0d2e2e1cbeb8971f22fe03b",
+  "modified_files": [
+    "docs/next-words.md",
+    "docs/settings-guide.md",
+    "engine/include/cxxime/config.h",
+    "engine/include/cxxime/laya_rerank.h",
+    "engine/src/laya/ngram.cpp",
+    "engine/src/laya/ngram.h",
+    "engine/src/laya_rerank.cc",
+    "server/src/session_manager.cc",
+    "server/src/session_manager.h"
+  ],
+  "configuration": {
+    "architecture": "x64",
+    "build_type": "Release",
+    "generator": "Ninja",
+    "msvc": "19.44.35229",
+    "msvc_toolset": "14.44.35207",
+    "cmake": "3.31.6-msvc6",
+    "ninja": "1.12.1",
+    "cxxime_production_build": false
+  },
+  "build_command": "VS_PATH='C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools' cmd.exe //d //c build_laya.bat",
+  "build_result": "PASS: [260/260], build OK",
+  "build_log": "logs/build_x64.log",
+  "products": [
+    {
+      "path": "C:\\Users\\SoSer\\Documents\\kimi\\workspace\\gram\\novel_gram_stage4\\upstream\\zhiyi_ime\\build\\server\\zhiyi-server.exe",
+      "bytes": 3234816,
+      "architecture": "AMD64 / x64",
+      "sha256": "96dd4ff07816ff0d0f1ec5bfdafe8bd57ecb62472dc29bb37b3d536a77355d14"
+    },
+    {
+      "path": "C:\\Users\\SoSer\\Documents\\kimi\\workspace\\gram\\novel_gram_stage4\\upstream\\zhiyi_ime\\build\\tsf\\zhiyi_tsf_x64.dll",
+      "bytes": 817664,
+      "architecture": "AMD64 / x64",
+      "sha256": "e7f2f54aad2a5004fc79b3a2c14223cd1667c524620ed4709369f98a50ff479a"
+    },
+    {
+      "path": "C:\\Users\\SoSer\\Documents\\kimi\\workspace\\gram\\novel_gram_stage4\\upstream\\zhiyi_ime\\build\\legacy_ime\\zhiyi_ime_x64.ime",
+      "bytes": 187392,
+      "architecture": "AMD64 / x64",
+      "sha256": "e51ce5f9e45d96430c453532ca3568a6b055ce300e28102685234d2edce3dcce"
+    },
+    {
+      "path": "C:\\Users\\SoSer\\Documents\\kimi\\workspace\\gram\\novel_gram_stage4\\upstream\\zhiyi_ime\\build\\settings\\zhiyi-settings.exe",
+      "bytes": 1633280,
+      "architecture": "AMD64 / x64",
+      "sha256": "79e2c89fa4c1152b426d31bdf60277926b08907a9887e7022d68f7c0a760ea4d"
+    },
+    {
+      "path": "C:\\Users\\SoSer\\Documents\\kimi\\workspace\\gram\\novel_gram_stage4\\upstream\\zhiyi_ime\\build\\resource\\zhiyi-resources.dll",
+      "bytes": 86528,
+      "architecture": "AMD64 / x64",
+      "sha256": "894ab58d62f1444b7448528a436dd3c1ca923741d40d59d6ba1df06a2ea6aa01"
+    },
+    {
+      "path": "C:\\Users\\SoSer\\Documents\\kimi\\workspace\\gram\\novel_gram_stage4\\upstream\\zhiyi_ime\\build\\engine\\cxxime-engine.lib",
+      "bytes": 94181988,
+      "architecture": "COFF static library (x64 build target)",
+      "sha256": "9bc040dfe1def8e276c5d213f8dd36a8ce23594b3ade4ed03a02287b033330a0"
+    }
+  ],
+  "model_reference": {
+    "path": "C:\\Users\\SoSer\\Documents\\kimi\\workspace\\gram\\novel_gram_stage3\\deliverable\\guyan_ngram_stage3\\models\\guyan_16books.ngram",
+    "bytes": 50883976,
+    "sha256": "89bd816f1f16eb50a9f2d86d64769dcc0e46540cbb648ebf6f99de1279981a81",
+    "included_in_delivery": false
+  },
+  "verification": {
+    "source_build": "PASS",
+    "guyan_model_loaded": "PASS",
+    "next_word_api": "PASS",
+    "english_next_word_api": "PASS",
+    "tsf_ui": "NOT_VERIFIED",
+    "installation_or_registry_changes": "NONE"
+  }
+}

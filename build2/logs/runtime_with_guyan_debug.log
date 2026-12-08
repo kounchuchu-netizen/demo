@@ -1,0 +1,6 @@
+[ZhiyiIME][laya] model loaded from C:\Users\SoSer\Documents\kimi\workspace\gram\novel_gram_stage4\upstream\zhiyi_ime\build\server\laya in 90720 ms (tokenizer built from json; laya.feather.onnx with the context's cache and the next-word decoder, weights packed on the heap; unified model (9067 characters))
+
+[ZhiyiIME][laya] n-gram loaded from C:\Users\SoSer\Documents\kimi\workspace\gram\novel_gram_stage3\deliverable\guyan_ngram_stage3\models\guyan_16books.ngram (48 MB)
+
+[ZhiyiIME][laya] next words: the model's decoder with C:\Users\SoSer\Documents\kimi\workspace\gram\novel_gram_stage4\upstream\zhiyi_ime\build\server\laya/next_rows.json
+

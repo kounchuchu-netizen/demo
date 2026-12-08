@@ -1,0 +1,115 @@
+{
+  "stage": "guyan_ngram_stage4",
+  "date": "2026-12-09",
+  "source_baseline_commit": "4de2821aa1c360ccb0d2e2e1cbeb8971f22fe03b",
+  "model_sha256": "89bd816f1f16eb50a9f2d86d64769dcc0e46540cbb648ebf6f99de1279981a81",
+  "status": {
+    "source_build": "PASS",
+    "model_load": "PASS",
+    "next_word_api": "PASS",
+    "tsf_ui": "NOT_VERIFIED"
+  },
+  "file_count_excluding_manifest": 20,
+  "files": [
+    {
+      "path": "build_info.json",
+      "bytes": 3407,
+      "sha256": "c7963363150342e7492647bcc9087a86ef9877687ef1b7dcbc2dba27a33f4935"
+    },
+    {
+      "path": "logs/build_x64.log",
+      "bytes": 24985,
+      "sha256": "75f869f4f888dd18a5fd6f7a10f9040baefcb87fed3908a04da326bb7654666b"
+    },
+    {
+      "path": "logs/runtime_real_with_guyan_debug.log",
+      "bytes": 641,
+      "sha256": "9467b83db4b23ac2a80e350220042ee6cbe47680f79fa40569077d371d223e2a"
+    },
+    {
+      "path": "logs/runtime_with_guyan_debug.log",
+      "bytes": 643,
+      "sha256": "292262fd1b314c4f23afa67d5c4418e272531557617999b307c87cd332b7c275"
+    },
+    {
+      "path": "logs/runtime_without_ngram_debug.log",
+      "bytes": 478,
+      "sha256": "7fa7c3e99ebeb6664c9f742689b3964fa26b6d729f622c26fe0974b728dbcdc1"
+    },
+    {
+      "path": "patches/zhiyi_ngram_only_stage4.patch",
+      "bytes": 18916,
+      "sha256": "c12d5a32b43910dd03057fc0c7d9a29c76fc3713b99afc9598161da1e82709b5"
+    },
+    {
+      "path": "predictions/real_contexts.json",
+      "bytes": 16971,
+      "sha256": "497e95aa618f1192cd6218e4261dcd4015533dc71eb054284e19a25c9720037f"
+    },
+    {
+      "path": "predictions/real_contexts_annotated.json",
+      "bytes": 50136,
+      "sha256": "0c0a80c5db0fa221d12c7439b9cec5dfb11de7cd921ba85e748ab431ad714fb0"
+    },
+    {
+      "path": "predictions/real_contexts_annotated.md",
+      "bytes": 5804,
+      "sha256": "7cf21a2f8a753f92c008ac175cd05f1a18e8d690b5ad46bbfb14866de072169c"
+    },
+    {
+      "path": "predictions/runtime_real_with_guyan.json",
+      "bytes": 22915,
+      "sha256": "20b929b98552fa0c3b6701b57f58c155c2480f2f3471f8f82a5ae503b6e6dbb4"
+    },
+    {
+      "path": "predictions/runtime_with_guyan.json",
+      "bytes": 6430,
+      "sha256": "1b7e9fc6f1a69e4d63838ca0c3290efbcff66ed19e91dbd4b17b5095bfc62a7a"
+    },
+    {
+      "path": "predictions/runtime_without_ngram.json",
+      "bytes": 1756,
+      "sha256": "ffc7a14e67b5edf2cb8700b524f2aa98a253b47fa66be4f130eb8afa80a023b6"
+    },
+    {
+      "path": "README.md",
+      "bytes": 8298,
+      "sha256": "35796b642350ba62ad258dfbe58a0afcd2a5fe96b6f59d7fa947f6b0c5ce5e15"
+    },
+    {
+      "path": "scripts/annotate_real_predictions.py",
+      "bytes": 11363,
+      "sha256": "acc019f92d8734b59c7e4149d97bed7115183b0b618c24508e177007901aa273"
+    },
+    {
+      "path": "scripts/extract_real_contexts.py",
+      "bytes": 5613,
+      "sha256": "82353e48e7929803d3bf63dab22fb5d1963306a6f6cc8ac0f555d723cc139afe"
+    },
+    {
+      "path": "scripts/package_stage4.py",
+      "bytes": 8945,
+      "sha256": "9c2654fe45439533b89c5ff23e558e3fbf493402b46add1cf1fbbd180fee7e5e"
+    },
+    {
+      "path": "tests/debug_capture.cpp",
+      "bytes": 3693,
+      "sha256": "fbf65b950b4e662c85e5a20993935a5738d5b0fd37778586ac00f1c5426d5679"
+    },
+    {
+      "path": "tests/laya_runtime_probe.cpp",
+      "bytes": 4655,
+      "sha256": "7dfedb127db1b5e6924365422f18b7a92e1ba860888624457108907db6ccd2bb"
+    },
+    {
+      "path": "tests/runtime_contexts.json",
+      "bytes": 486,
+      "sha256": "7dcc3a9ad611b48edacfa48b9f1f388f3c1ba696312b2ef551bff0d0484fd4f4"
+    },
+    {
+      "path": "tools/laya_smoke/CMakeLists.txt",
+      "bytes": 611,
+      "sha256": "e193a404a63893d108e345b633a62fc925aa5e0aebe33a784dc606f8434d52a8"
+    }
+  ]
+}

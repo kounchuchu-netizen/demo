@@ -1,0 +1,13 @@
+{
+  "cases": [
+    {"id": "pronoun_he", "context": "他"},
+    {"id": "action_low_voice", "context": "低声"},
+    {"id": "action_nod", "context": "点了点头"},
+    {"id": "title_girl", "context": "姑娘"},
+    {"id": "function_already", "context": "已经"},
+    {"id": "fixed_expression", "context": "阿弥陀佛"},
+    {"id": "negative_unknown", "context": "龘"},
+    {"id": "mixed_chinese_mode", "context": "他abc"}
+  ],
+  "english_contexts": ["I am", "hello", "this is"]
+}

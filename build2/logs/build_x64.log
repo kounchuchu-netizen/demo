@@ -1,0 +1,280 @@
+-- The C compiler identification is MSVC 19.44.35229.0
+-- The CXX compiler identification is MSVC 19.44.35229.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Performing Test COMPILER_HAS_DEPRECATED_ATTR
+-- Performing Test COMPILER_HAS_DEPRECATED_ATTR - Failed
+-- Performing Test COMPILER_HAS_DEPRECATED
+-- Performing Test COMPILER_HAS_DEPRECATED - Success
+-- Configuring done (3.1s)
+-- Generating done (0.2s)
+-- Build files have been written to: C:/Users/SoSer/Documents/kimi/workspace/gram/novel_gram_stage4/upstream/zhiyi_ime/build
+[1/260] Building C object third_party\miniz\CMakeFiles\miniz.dir\miniz_tinfl.c.obj
+[2/260] Building C object third_party\miniz\CMakeFiles\miniz.dir\miniz_tdef.c.obj
+[3/260] Building C object third_party\miniz\CMakeFiles\miniz.dir\miniz_zip.c.obj
+[4/260] Building C object third_party\miniz\CMakeFiles\miniz.dir\miniz.c.obj
+[5/260] Building CXX object shared\CMakeFiles\cxxime-shared.dir\src\key_gesture.cc.obj
+[6/260] Building CXX object shared\CMakeFiles\cxxime-shared.dir\src\key_event.cc.obj
+[7/260] Building CXX object shared\CMakeFiles\cxxime-shared.dir\src\keyboard_shortcut.cc.obj
+[8/260] Building CXX object shared\CMakeFiles\cxxime-shared.dir\src\thread_key_hook.cc.obj
+[9/260] Building CXX object shared\CMakeFiles\cxxime-shared.dir\src\mpscq.cc.obj
+[10/260] Building CXX object shared\CMakeFiles\cxxime-shared.dir\src\dictionary_monitor.cc.obj
+[11/260] Building CXX object shared\CMakeFiles\cxxime-shared.dir\src\diagnostic_log_maintenance.cc.obj
+[12/260] Building CXX object shared\CMakeFiles\cxxime-shared.dir\src\diagnostic_log_path.cc.obj
+[13/260] Building CXX object shared\CMakeFiles\cxxime-shared.dir\src\ordinary_candidate.cc.obj
+[14/260] Building CXX object shared\CMakeFiles\cxxime-shared.dir\src\data_path.cc.obj
+[15/260] Linking C static library third_party\miniz\miniz.lib
+[16/260] Building CXX object shared\CMakeFiles\cxxime-shared.dir\src\problem_log.cc.obj
+[17/260] Building CXX object shared\CMakeFiles\cxxime-shared.dir\src\query_trace_log.cc.obj
+[18/260] Building CXX object shared\CMakeFiles\cxxime-shared.dir\src\settings_launcher.cc.obj
+[19/260] Building CXX object shared\CMakeFiles\cxxime-shared.dir\src\user_dict_validation.cc.obj
+[20/260] Building CXX object shared\CMakeFiles\cxxime-shared.dir\src\settings_launcher_util.cc.obj
+[21/260] Building CXX object shared\CMakeFiles\cxxime-shared.dir\src\ui_presentation_trace.cc.obj
+[22/260] Building CXX object shared\CMakeFiles\cxxime-shared.dir\src\server_launcher.cc.obj
+[23/260] Building CXX object shared\CMakeFiles\cxxime-shared.dir\src\tsf_factory.cc.obj
+[24/260] Building CXX object installer\CMakeFiles\cxxime-installer-lock.dir\src\installer_lock.cc.obj
+[25/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\composition_state.cc.obj
+[26/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\commit_learning.cc.obj
+[27/260] Building CXX object installer\CMakeFiles\cxxime-installer-lock.dir\src\installer_version.cc.obj
+[28/260] Building CXX object shared\CMakeFiles\cxxime-shared.dir\__\diagnostics\host_takeover\stubs\host_trace.cc.obj
+[29/260] Building CXX object installer\CMakeFiles\cxxime-installer-lock.dir\src\installer_lifecycle.cc.obj
+[30/260] Building CXX object shared\CMakeFiles\cxxime-shared.dir\src\dictionary_manifest.cc.obj
+[31/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\pinyin_resource.cc.obj
+[32/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\composition_presentation.cc.obj
+[33/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\pinyin_segment_paths.cc.obj
+[34/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\pinyin_scheme.cc.obj
+[35/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\pinyin_segmentor.cc.obj
+[36/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\context.cc.obj
+[37/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\mapped_file.cc.obj
+[38/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\pinyin_user_code.cc.obj
+[39/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\dict_span_query.cc.obj
+[40/260] Building CXX object shared\CMakeFiles\cxxime-shared.dir\src\diagnostics_config.cc.obj
+[41/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\dict_user_data.cc.obj
+[42/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\user_data_file.cc.obj
+[43/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\dict_wubi_query.cc.obj
+[44/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\dict.cc.obj
+[45/260] Building CXX object installer\CMakeFiles\cxxime-installer-lock.dir\src\installer_ui_language.cc.obj
+[46/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\disabled_system_lexicon.cc.obj
+[47/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\user_lexicon_query.cc.obj
+[48/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\user_lexicon_state.cc.obj
+[49/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\user_lexicon.cc.obj
+[50/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\extension_lexicon.cc.obj
+[51/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\wubi_prefix_index.cc.obj
+[52/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\word_list_read.cc.obj
+[53/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\word_list_resolve.cc.obj
+[54/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\candidate_preference.cc.obj
+[55/260] Building CXX object installer\CMakeFiles\cxxime-installer-lock.dir\src\installer_lifecycle_state.cc.obj
+[56/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\user_data_merge.cc.obj
+[57/260] Building CXX object installer\CMakeFiles\cxxime-installer-lock.dir\src\installer_lifecycle_cleanup.cc.obj
+[58/260] Building CXX object shared\CMakeFiles\cxxime-shared.dir\src\user_backup.cc.obj
+[59/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\manual_candidate_order.cc.obj
+[60/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\spellings_index.cc.obj
+[61/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\pinyin_path_filter.cc.obj
+[62/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\wubi_input_policy.cc.obj
+[63/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\syllabifier.cc.obj
+[64/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\page_key.cc.obj
+[65/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\wubi_processor.cc.obj
+[66/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\pinyin_processor.cc.obj
+[67/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\pinyin_partial_candidates.cc.obj
+[68/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\wubi_translator.cc.obj
+[69/260] Linking CXX static library shared\cxxime-shared.lib
+[70/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\glossary.cc.obj
+[71/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\pinyin_composer.cc.obj
+[72/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\candidate_placement.cc.obj
+[73/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\output_composer.cc.obj
+[74/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\short_code_cache.cc.obj
+[75/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\uv_mode_processor.cc.obj
+[76/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\ascii_composer.cc.obj
+[77/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\custom_phrases.cc.obj
+[78/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\engine_runtime.cc.obj
+[79/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\v_mode.cc.obj
+[80/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\symbol_processor.cc.obj
+[81/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\vulkan_gpus.cc.obj
+[82/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\english_candidates.cc.obj
+[83/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\gpu_adapters.cc.obj
+[84/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\english_lexicon.cc.obj
+[85/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\pinyin_translator.cc.obj
+[86/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\laya\text_util.cpp.obj
+[87/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\u_mode.cc.obj
+[88/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\laya\model_sentences.cpp.obj
+[89/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\laya\ngram.cpp.obj
+[90/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\config.cc.obj
+[91/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\punctuation.cc.obj
+[92/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\english_learning.cc.obj
+[93/260] Building CXX object ipc\CMakeFiles\cxxime-ipc.dir\src\control_protocol.cc.obj
+[94/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\experience_log.cc.obj
+[95/260] Building CXX object ipc\CMakeFiles\cxxime-ipc.dir\src\control_client.cc.obj
+[96/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\voice_recognizer.cc.obj
+[97/260] Building CXX object ipc\CMakeFiles\cxxime-ipc.dir\src\ipc_server.cc.obj
+[98/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\voice_files.cc.obj
+[99/260] Building CXX object ipc\CMakeFiles\cxxime-ipc.dir\src\pipe_names.cc.obj
+[100/260] Building CXX object ipc\CMakeFiles\cxxime-ipc.dir\src\ipc_client.cc.obj
+[101/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\engine.cc.obj
+[102/260] Building CXX object ipc\CMakeFiles\cxxime-ipc.dir\src\control_server.cc.obj
+[103/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\laya\slots.cpp.obj
+[104/260] Building CXX object ipc\CMakeFiles\cxxime-ipc.dir\src\ui_pipe.cc.obj
+[105/260] Building CXX object ipc\CMakeFiles\cxxime-ipc.dir\src\ui_protocol.cc.obj
+[106/260] Building CXX object ipc\CMakeFiles\cxxime-ipc.dir\src\ui_channel_client.cc.obj
+[107/260] Building CXX object ipc\CMakeFiles\cxxime-ipc.dir\src\ui_channel_server.cc.obj
+[108/260] Copying Laya model file next_rows.json
+[109/260] Copying Laya model file laya.feather.onnx
+[110/260] Copying Laya model file tokenizer.json
+[111/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\laya_rerank.cc.obj
+[112/260] Copying Laya model file unified_vocab.json
+[113/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\laya\reranker.cpp.obj
+[114/260] Building CXX object ui\CMakeFiles\cxxime-ui.dir\src\gdi_renderer.cc.obj
+[115/260] Building CXX object ui\CMakeFiles\cxxime-ui.dir\src\d2d_renderer.cc.obj
+[116/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\symbol_table.cc.obj
+[117/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\qwen_asr.cc.obj
+[118/260] Building CXX object ui\CMakeFiles\cxxime-ui.dir\src\candidate_window.cc.obj
+[119/260] Building CXX object ui\CMakeFiles\cxxime-ui.dir\src\theme.cc.obj
+[120/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\laya\next_words.cpp.obj
+[121/260] Building CXX object ui\CMakeFiles\cxxime-ui.dir\src\layout.cc.obj
+[122/260] Linking CXX static library installer\cxxime-installer-lock.lib
+[123/260] Building CXX object ui\CMakeFiles\cxxime-ui.dir\src\window_position.cc.obj
+[124/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\machine_translation.cc.obj
+[125/260] Building CXX object update\CMakeFiles\cxxime-update.dir\src\update_crypto.cc.obj
+[126/260] Building CXX object tools\topn_index\CMakeFiles\cxxime-topn-index-builder.dir\candidate_store_file.cc.obj
+[127/260] Building CXX object ipc\CMakeFiles\cxxime-ipc.dir\src\lexicon_control.cc.obj
+[128/260] Building CXX object ipc\CMakeFiles\cxxime-ipc.dir\src\user_backup_control.cc.obj
+[129/260] Building CXX object update\CMakeFiles\cxxime-update.dir\src\update_http.cc.obj
+[130/260] Building CXX object tools\topn_index\CMakeFiles\cxxime-topn-index-builder.dir\intermediate_reader.cc.obj
+[131/260] Building CXX object engine\CMakeFiles\cxxime-engine.dir\src\laya\tokenizer.cpp.obj
+[132/260] Building CXX object update\CMakeFiles\cxxime-update.dir\src\update_offline.cc.obj
+[133/260] Building CXX object tools\topn_index\CMakeFiles\cxxime-topn-index-builder.dir\index_writer.cc.obj
+[134/260] Building CXX object legacy_ime\CMakeFiles\cxxime-ime.dir\src\legacy_common.cpp.obj
+[135/260] Building CXX object legacy_ime\CMakeFiles\cxxime-ime.dir\__\diagnostics\host_takeover\stubs\legacy.cc.obj
+[136/260] Building RC object resource\CMakeFiles\cxxime-resources.dir\version\cxxime-resources_version.rc.res
+[137/260] Building RC object legacy_ime\CMakeFiles\cxxime-ime.dir\version\cxxime-ime_version.rc.res
+[138/260] Linking CXX static library engine\cxxime-engine.lib
+[139/260] Building RC object resource\CMakeFiles\cxxime-resources.dir\cxxime-resources.rc.res
+[140/260] Building CXX object tsf\CMakeFiles\cxxime-tsf.dir\src\effective_edit_target.cpp.obj
+[141/260] Building CXX object tsf\CMakeFiles\cxxime-tsf.dir\src\globals.cpp.obj
+[142/260] Building CXX object legacy_ime\CMakeFiles\cxxime-ime.dir\src\legacy_ime.cpp.obj
+[143/260] Building CXX object legacy_ime\CMakeFiles\cxxime-ime.dir\src\legacy_ui.cpp.obj
+[144/260] Building CXX object tsf\CMakeFiles\cxxime-tsf.dir\src\config_coordinator.cpp.obj
+[145/260] Building CXX object tsf\CMakeFiles\cxxime-tsf.dir\src\candidate_presentation.cpp.obj
+[146/260] Building CXX object ipc\CMakeFiles\cxxime-ipc.dir\src\word_list_control.cc.obj
+[147/260] Building CXX object tsf\CMakeFiles\cxxime-tsf.dir\src\engine_response.cpp.obj
+[148/260] Building CXX object tsf\CMakeFiles\cxxime-tsf.dir\src\edit_target.cc.obj
+[149/260] Building CXX object tsf\CMakeFiles\cxxime-tsf.dir\src\class_factory.cpp.obj
+[150/260] Building CXX object legacy_ime\CMakeFiles\cxxime-ime.dir\src\legacy_session.cpp.obj
+[151/260] Building CXX object tsf\CMakeFiles\cxxime-tsf.dir\src\dllmain.cpp.obj
+[152/260] Linking CXX static library ipc\cxxime-ipc.lib
+[153/260] Building CXX object tsf\CMakeFiles\cxxime-tsf.dir\src\text_service_focus.cpp.obj
+[154/260] Building CXX object tsf\CMakeFiles\cxxime-tsf.dir\src\text_service_session.cpp.obj
+[155/260] Building CXX object update\CMakeFiles\cxxime-update.dir\src\update_manifest.cc.obj
+[156/260] Building CXX object tsf\CMakeFiles\cxxime-tsf.dir\src\text_service_response.cpp.obj
+[157/260] Building CXX object tsf\CMakeFiles\cxxime-tsf.dir\src\text_service_key.cpp.obj
+[158/260] Building CXX object tsf\CMakeFiles\cxxime-tsf.dir\src\text_service_voice.cpp.obj
+[159/260] Building CXX object tsf\CMakeFiles\cxxime-tsf.dir\src\text_service.cpp.obj
+[160/260] Building CXX object tsf\CMakeFiles\cxxime-tsf.dir\src\text_service_edit.cpp.obj
+[161/260] Building CXX object tsf\CMakeFiles\cxxime-tsf.dir\src\text_service_context.cpp.obj
+[162/260] Building CXX object tsf\CMakeFiles\cxxime-tsf.dir\src\text_service_candidate.cpp.obj
+[163/260] Building CXX object tsf\CMakeFiles\cxxime-tsf.dir\src\text_service_composition.cpp.obj
+[164/260] Building CXX object tsf\CMakeFiles\cxxime-tsf.dir\src\text_before_caret.cpp.obj
+[165/260] Building CXX object tsf\CMakeFiles\cxxime-tsf.dir\src\text_service_gesture.cpp.obj
+[166/260] Building CXX object tsf\CMakeFiles\cxxime-tsf.dir\src\text_service_layout.cpp.obj
+[167/260] Building CXX object tsf\CMakeFiles\cxxime-tsf.dir\src\tsf_log_writer.cpp.obj
+[168/260] Building CXX object tsf\CMakeFiles\cxxime-tsf.dir\src\text_service_compartment.cpp.obj
+[169/260] Building CXX object tsf\CMakeFiles\cxxime-tsf.dir\src\text_service_activation.cpp.obj
+[170/260] Building CXX object tsf\CMakeFiles\cxxime-tsf.dir\src\display_attribute.cpp.obj
+[171/260] Building CXX object tsf\CMakeFiles\cxxime-tsf.dir\src\text_service_trace.cpp.obj
+[172/260] Building CXX object tsf\CMakeFiles\cxxime-tsf.dir\src\ui_presentation_batch.cpp.obj
+[173/260] Building CXX object tsf\CMakeFiles\cxxime-tsf.dir\src\search_candidate_list.cpp.obj
+[174/260] Building CXX object tsf\CMakeFiles\cxxime-tsf.dir\src\host_compatibility\host_classification_compatibility.cc.obj
+[175/260] Building CXX object tsf\CMakeFiles\cxxime-tsf.dir\src\register.cpp.obj
+[176/260] Building CXX object tsf\CMakeFiles\cxxime-tsf.dir\src\ui_presentation_bridge.cpp.obj
+[177/260] Building CXX object tsf\CMakeFiles\cxxime-tsf.dir\src\key_event_sink.cpp.obj
+[178/260] Building CXX object tsf\CMakeFiles\cxxime-tsf.dir\src\text_service_config.cpp.obj
+[179/260] Building CXX object tsf\CMakeFiles\cxxime-tsf.dir\src\host_compatibility\host_classification_runtime.cc.obj
+[180/260] Building CXX object tsf\CMakeFiles\cxxime-tsf.dir\src\edit_session.cpp.obj
+[181/260] Building CXX object tsf\CMakeFiles\cxxime-tsf.dir\src\candidate_ui_element.cpp.obj
+[182/260] Building CXX object tsf\CMakeFiles\cxxime-tsf.dir\src\host_compatibility\host_ime_private_api.cc.obj
+[183/260] Building CXX object tsf\CMakeFiles\cxxime-tsf.dir\src\resource_loader.cc.obj
+[184/260] Building CXX object tsf\CMakeFiles\cxxime-tsf.dir\src\input_indicator_controller.cpp.obj
+[185/260] Building CXX object tsf\CMakeFiles\cxxime-tsf.dir\src\reading_ui_element.cpp.obj
+[186/260] Building CXX object tsf\CMakeFiles\cxxime-tsf.dir\src\language_bar.cpp.obj
+[187/260] Building CXX object server\CMakeFiles\cxxime-server.dir\src\next_words_worker.cc.obj
+[188/260] Building CXX object server\CMakeFiles\cxxime-server.dir\src\diagnostic_log_maintenance_worker.cc.obj
+[189/260] Building CXX object server\CMakeFiles\cxxime-server.dir\src\continuation_worker.cc.obj
+[190/260] Building CXX object server\CMakeFiles\cxxime-server.dir\src\candidate_preference_save_worker.cc.obj
+[191/260] Building RC object tsf\CMakeFiles\cxxime-tsf.dir\version\cxxime-tsf_version.rc.res
+[192/260] Building CXX object server\CMakeFiles\cxxime-server.dir\src\config_write_coordinator.cc.obj
+[193/260] Building CXX object server\CMakeFiles\cxxime-server.dir\src\input_method_hotkey.cc.obj
+[194/260] Building CXX object server\CMakeFiles\cxxime-server.dir\src\system_lifecycle_monitor.cc.obj
+[195/260] Building CXX object tsf\CMakeFiles\cxxime-tsf.dir\__\diagnostics\host_takeover\stubs\tsf.cc.obj
+[196/260] Building CXX object server\CMakeFiles\cxxime-server.dir\src\ipc_response_builder.cc.obj
+[197/260] Building CXX object server\CMakeFiles\cxxime-server.dir\src\ui_candidate_page_conversion.cc.obj
+[198/260] Building CXX object server\CMakeFiles\cxxime-server.dir\src\ui_presentation_router.cc.obj
+[199/260] Building CXX object server\CMakeFiles\cxxime-server.dir\src\machine_translator.cc.obj
+[200/260] Building CXX object server\CMakeFiles\cxxime-server.dir\src\lexicon_control_handler.cc.obj
+[201/260] Building CXX object server\CMakeFiles\cxxime-server.dir\src\ui_presentation_controller.cc.obj
+[202/260] Building CXX object server\CMakeFiles\cxxime-server.dir\src\main.cc.obj
+[203/260] Building CXX object server\CMakeFiles\cxxime-server.dir\src\server_app.cc.obj
+[204/260] Building CXX object server\CMakeFiles\cxxime-server.dir\src\voice_overlay.cc.obj
+[205/260] Building RC object server\CMakeFiles\cxxime-server.dir\version\cxxime-server_version.rc.res
+[206/260] Building CXX object server\CMakeFiles\cxxime-server.dir\src\voice_service.cc.obj
+[207/260] Building CXX object server\CMakeFiles\cxxime-server.dir\src\phrase_service.cc.obj
+[208/260] Linking CXX static library ui\cxxime-ui.lib
+[209/260] Building CXX object server\CMakeFiles\cxxime-server.dir\src\voice_recorder.cc.obj
+[210/260] Building CXX object installer\CMakeFiles\cxxime-installer-helper.dir\src\installer_lifecycle_command.cc.obj
+[211/260] Building CXX object installer\CMakeFiles\cxxime-installer-helper.dir\src\main.cc.obj
+[212/260] Building RC object installer\CMakeFiles\cxxime-installer-helper.dir\version\cxxime-installer-helper_version.rc.res
+[213/260] Building CXX object server\CMakeFiles\cxxime-server.dir\src\config_store.cc.obj
+[214/260] Linking CXX static library update\cxxime-update.lib
+[215/260] Building CXX object installer\CMakeFiles\cxxime-installer-helper.dir\src\installer_path_security.cc.obj
+[216/260] Linking CXX static library tools\topn_index\cxxime-topn-index-builder.lib
+[217/260] Building CXX object installer\CMakeFiles\cxxime-installer-helper.dir\src\installer_tsf.cc.obj
+[218/260] Building CXX object tools\topn_index\CMakeFiles\cxxime-topn-index-reader.dir\index_reader.cc.obj
+[219/260] Building CXX object installer\CMakeFiles\cxxime-installer-helper.dir\src\installer_server_process.cc.obj
+[220/260] Building CXX object tools\topn_index\CMakeFiles\topn_builder.dir\main.cc.obj
+[221/260] Building CXX object settings\CMakeFiles\cxxime-settings.dir\editor_about_panel.cc.obj
+[222/260] Building CXX object settings\CMakeFiles\cxxime-settings.dir\main.cc.obj
+[223/260] Building CXX object settings\CMakeFiles\cxxime-settings.dir\editor_controls.cc.obj
+[224/260] Building CXX object settings\CMakeFiles\cxxime-settings.dir\editor_offline.cc.obj
+[225/260] Building CXX object settings\CMakeFiles\cxxime-settings.dir\editor_word_list_panel.cc.obj
+[226/260] Building CXX object settings\CMakeFiles\cxxime-settings.dir\editor_advanced_panel.cc.obj
+[227/260] Building CXX object settings\CMakeFiles\cxxime-settings.dir\editor_general_panel.cc.obj
+[228/260] Building CXX object settings\CMakeFiles\cxxime-settings.dir\editor_app.cc.obj
+[229/260] Building CXX object settings\CMakeFiles\cxxime-settings.dir\editor_my_words.cc.obj
+[230/260] Building CXX object settings\CMakeFiles\cxxime-settings.dir\editor_gpu.cc.obj
+[231/260] Building CXX object settings\CMakeFiles\cxxime-settings.dir\editor_punctuation.cc.obj
+[232/260] Building CXX object settings\CMakeFiles\cxxime-settings.dir\data_move.cc.obj
+[233/260] Building CXX object settings\CMakeFiles\cxxime-settings.dir\editor_theme.cc.obj
+[234/260] Building CXX object server\CMakeFiles\cxxime-server.dir\src\user_backup_service.cc.obj
+[235/260] Building C object third_party\sqlite3\CMakeFiles\sqlite3.dir\sqlite3.c.obj
+[236/260] Building CXX object settings\CMakeFiles\cxxime-settings.dir\editor_learning_panel.cc.obj
+[237/260] Building CXX object settings\CMakeFiles\cxxime-settings.dir\editor_update_panel.cc.obj
+[238/260] Building CXX object settings\CMakeFiles\cxxime-settings.dir\editor_phrase_panel.cc.obj
+[239/260] Building CXX object settings\CMakeFiles\cxxime-settings.dir\hotkey_check.cc.obj
+[240/260] Building CXX object settings\CMakeFiles\cxxime-settings.dir\editor_data_folder.cc.obj
+[241/260] Building RC object settings\CMakeFiles\cxxime-settings.dir\settings.rc.res
+[242/260] Building CXX object settings\CMakeFiles\cxxime-settings.dir\key_capture.cc.obj
+[243/260] Building RC object settings\CMakeFiles\cxxime-settings.dir\version\cxxime-settings_version.rc.res
+[244/260] Building CXX object settings\CMakeFiles\cxxime-settings.dir\switch_keys.cc.obj
+[245/260] Linking C static library third_party\sqlite3\sqlite3.lib
+[246/260] Building CXX object settings\CMakeFiles\cxxime-settings.dir\editor_backup.cc.obj
+[247/260] Building CXX object server\CMakeFiles\cxxime-server.dir\src\session_manager.cc.obj
+[248/260] Linking CXX static library tools\topn_index\cxxime-topn-index-reader.lib
+[249/260] Linking C shared library resource\zhiyi-resources.dll
+[250/260] Linking CXX shared library legacy_ime\zhiyi_ime_x64.ime
+[251/260] Linking CXX shared library tsf\zhiyi_tsf_x64.dll
+[252/260] Linking CXX executable tools\topn_index\topn_builder.exe
+[253/260] Linking CXX executable installer\zhiyi-installer-helper.exe
+[254/260] Building CXX object server\CMakeFiles\cxxime-server.dir\src\word_list_service.cc.obj
+[255/260] Building CXX object settings\CMakeFiles\cxxime-settings.dir\editor_voice_panel.cc.obj
+[256/260] Building CXX object settings\CMakeFiles\cxxime-settings.dir\glossary_packs.cc.obj
+[257/260] Building CXX object settings\CMakeFiles\cxxime-settings.dir\editor_translator.cc.obj
+[258/260] Linking CXX executable server\zhiyi-server.exe
+[259/260] Building CXX object settings\CMakeFiles\cxxime-settings.dir\i18n.cc.obj
+[260/260] Linking CXX executable settings\zhiyi-settings.exe
+build OK

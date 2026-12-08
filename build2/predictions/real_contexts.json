@@ -1,0 +1,451 @@
+{
+  "selection": "16书训练语料内确定性定性抽查，不是泛化测试集",
+  "real_context_count": 25,
+  "negative_case_count": 2,
+  "cases": [
+    {
+      "id": "乌金坠_p8_s1_w9",
+      "novel": "乌金坠",
+      "derived_corpus_line": 8,
+      "sentence_index": 1,
+      "target_word_index_one_based": 9,
+      "category": "人物言行",
+      "context": "贵妃的视线重新落在凤袍上",
+      "model_context_last_12_chars": "贵妃的视线重新落在凤袍上",
+      "context_chars": 12,
+      "previous_words": [
+        "凤袍",
+        "上"
+      ],
+      "actual_next": "看",
+      "source_sentence": "贵妃的视线重新落在凤袍上，“看屋子的奴才不尽心，瞧瞧落的满肩的灰！”"
+    },
+    {
+      "id": "剑拥明月_p633_s1_w10",
+      "novel": "剑拥明月",
+      "derived_corpus_line": 633,
+      "sentence_index": 1,
+      "target_word_index_one_based": 10,
+      "category": "称谓",
+      "context": "贺仲亭听了点头叹了声我在",
+      "model_context_last_12_chars": "贺仲亭听了点头叹了声我在",
+      "context_chars": 12,
+      "previous_words": [
+        "我",
+        "在"
+      ],
+      "actual_next": "陛下",
+      "source_sentence": "贺仲亭听了，点头叹了声，“我在陛下面前提起云川，是想引陛下动摇再往汀州之决心，从而转道回玉京，子嘉啊，当下叛军未除，敌暗我明，陛下这趟南巡本就是凶险重重。”"
+    },
+    {
+      "id": "吉祥纹莲花楼_p10_s1_w8",
+      "novel": "吉祥纹莲花楼",
+      "derived_corpus_line": 10,
+      "sentence_index": 1,
+      "target_word_index_one_based": 8,
+      "category": "虚词",
+      "context": "一阵阵缥缈的声音像什么人",
+      "model_context_last_12_chars": "一阵阵缥缈的声音像什么人",
+      "context_chars": 12,
+      "previous_words": [
+        "什么",
+        "人"
+      ],
+      "actual_next": "在",
+      "source_sentence": "一阵阵缥缈的声音，像什么人在唱歌，似乎唱得十分认真，那声调却很奇怪……"
+    },
+    {
+      "id": "她不是潘金莲_p1_s2_w10",
+      "novel": "她不是潘金莲",
+      "derived_corpus_line": 1,
+      "sentence_index": 2,
+      "target_word_index_one_based": 10,
+      "category": "固定表达",
+      "context": "西屏扭头和那老船家说烦您",
+      "model_context_last_12_chars": "西屏扭头和那老船家说烦您",
+      "context_chars": 12,
+      "previous_words": [
+        "烦",
+        "您"
+      ],
+      "actual_next": "老人家",
+      "source_sentence": "西屏扭头和那老船家说：“烦您老人家靠岸后多等一会，接我的人想必稍候才能到。”"
+    },
+    {
+      "id": "姑母撩人_p87_s1_w8",
+      "novel": "姑母撩人",
+      "derived_corpus_line": 87,
+      "sentence_index": 1,
+      "target_word_index_one_based": 8,
+      "category": "人物指代",
+      "context": "奚桓抬起寒噤噤的一张脸睨",
+      "model_context_last_12_chars": "奚桓抬起寒噤噤的一张脸睨",
+      "context_chars": 12,
+      "previous_words": [
+        "一张",
+        "脸睨"
+      ],
+      "actual_next": "她",
+      "source_sentence": "奚桓抬起寒噤噤的一张脸睨她一眼，小小的个头，却拔出千丈高的气焰。"
+    },
+    {
+      "id": "孤城闭_p1_s2_w7",
+      "novel": "孤城闭",
+      "derived_corpus_line": 1,
+      "sentence_index": 2,
+      "target_word_index_one_based": 7,
+      "category": "叙述动作",
+      "context": "纵恣胸臆无所畏惮数违君父",
+      "model_context_last_12_chars": "纵恣胸臆无所畏惮数违君父",
+      "context_chars": 12,
+      "previous_words": [
+        "数",
+        "违君父"
+      ],
+      "actual_next": "之命",
+      "source_sentence": "纵恣胸臆，无所畏惮，数违君父之命，陵蔑夫家”，男主角“不自谨，过恶至大。"
+    },
+    {
+      "id": "折腰_p214_s1_w8",
+      "novel": "折腰",
+      "derived_corpus_line": 214,
+      "sentence_index": 1,
+      "target_word_index_one_based": 8,
+      "category": "人物言行",
+      "context": "大乔出神片刻最后轻轻摇了",
+      "model_context_last_12_chars": "大乔出神片刻最后轻轻摇了",
+      "context_chars": 12,
+      "previous_words": [
+        "摇",
+        "了"
+      ],
+      "actual_next": "摇头",
+      "source_sentence": "大乔出神片刻，最后轻轻摇了摇头：“这样我就更不能走了。"
+    },
+    {
+      "id": "招魂_p130_s1_w9",
+      "novel": "招魂",
+      "derived_corpus_line": 130,
+      "sentence_index": 1,
+      "target_word_index_one_based": 9,
+      "category": "称谓",
+      "context": "幸好姑娘昨儿也瞧见了觅枝",
+      "model_context_last_12_chars": "幸好姑娘昨儿也瞧见了觅枝",
+      "context_chars": 12,
+      "previous_words": [
+        "觅",
+        "枝"
+      ],
+      "actual_next": "姑娘",
+      "source_sentence": "“幸好姑娘昨儿也瞧见了觅枝姑娘的马车，事先与那农妇和坐婆通了气口，”星珠蹲在倪素身侧，“真是好险，若是二爷使了银子，她二人改了口就不好了。”"
+    },
+    {
+      "id": "月中僧_p2_s1_w8",
+      "novel": "月中僧",
+      "derived_corpus_line": 2,
+      "sentence_index": 1,
+      "target_word_index_one_based": 8,
+      "category": "虚词",
+      "context": "她的好奇心来于不留神翻到",
+      "model_context_last_12_chars": "她的好奇心来于不留神翻到",
+      "context_chars": 12,
+      "previous_words": [
+        "留神",
+        "翻到"
+      ],
+      "actual_next": "的",
+      "source_sentence": "她的好奇心来于不留神翻到的一本杂书，上头关于“云.雨.之.欢”的描述，让她满头雾水，却面红心跳。"
+    },
+    {
+      "id": "有匪_p11_s2_w9",
+      "novel": "有匪",
+      "derived_corpus_line": 11,
+      "sentence_index": 2,
+      "target_word_index_one_based": 9,
+      "category": "固定表达",
+      "context": "这一招叫做撞南山走的乃是",
+      "model_context_last_12_chars": "这一招叫做撞南山走的乃是",
+      "context_chars": 12,
+      "previous_words": [
+        "的",
+        "乃是"
+      ],
+      "actual_next": "四十八",
+      "source_sentence": "这一招叫做“撞南山”，走的乃是四十八寨中“千钟”一派的路数，刚猛无双。"
+    },
+    {
+      "id": "浮图塔_p30_s1_w7",
+      "novel": "浮图塔",
+      "derived_corpus_line": 30,
+      "sentence_index": 1,
+      "target_word_index_one_based": 7,
+      "category": "人物指代",
+      "context": "李美人似有些难堪踅过身道",
+      "model_context_last_12_chars": "李美人似有些难堪踅过身道",
+      "context_chars": 12,
+      "previous_words": [
+        "过",
+        "身道"
+      ],
+      "actual_next": "我",
+      "source_sentence": "李美人似有些难堪，踅过身道：“我记得曾和你提起过秉笔太监闫荪琅，你还记不记得？"
+    },
+    {
+      "id": "深宫缭乱_p1_s2_w8",
+      "novel": "深宫缭乱",
+      "derived_corpus_line": 1,
+      "sentence_index": 2,
+      "target_word_index_one_based": 8,
+      "category": "叙述动作",
+      "context": "随墙门上的灯笼在凄风苦雨",
+      "model_context_last_12_chars": "随墙门上的灯笼在凄风苦雨",
+      "context_chars": 12,
+      "previous_words": [
+        "在",
+        "凄风苦雨"
+      ],
+      "actual_next": "里",
+      "source_sentence": "随墙门上的灯笼在凄风苦雨里摇曳，牛皮纸里拳头大的一点亮，泼洒在地，是迷滂滂的一片昏黄。"
+    },
+    {
+      "id": "知否？知否？应是绿肥红瘦_p27_s1_w9",
+      "novel": "知否？知否？应是绿肥红瘦",
+      "derived_corpus_line": 27,
+      "sentence_index": 1,
+      "target_word_index_one_based": 9,
+      "category": "人物言行",
+      "context": "房妈妈不敢受礼侧身服了服",
+      "model_context_last_12_chars": "房妈妈不敢受礼侧身服了服",
+      "context_chars": 12,
+      "previous_words": [
+        "了",
+        "服"
+      ],
+      "actual_next": "道",
+      "source_sentence": "房妈妈不敢受礼，侧身服了服，道：“那老婆子就饶舌了，那林姨娘的母亲与老太太原是在闺中相识的，说起来当时也不过几面之缘，本就不比另几个闺中姊妹要好，各自出嫁后更是全无来往，我是自小服侍老太太的，这事最清楚不过，后来她夫家行止不当获了罪，虽未抄家杀头，却也门庭没落，那年林老太太的当家男人病逝，她又膝下无子，一时没了依仗，带着女儿度日凄凉，临死前她寻到老太太处，只求着老太太看在当日的闺中情分，好歹照料她女儿一二，她那些亲戚个个如狼似虎，没的害了女孩子。"
+    },
+    {
+      "id": "簪缨世族_p9_s1_w10",
+      "novel": "簪缨世族",
+      "derived_corpus_line": 9,
+      "sentence_index": 1,
+      "target_word_index_one_based": 10,
+      "category": "称谓",
+      "context": "齐嬷嬷是汴州人她刚刚正与",
+      "model_context_last_12_chars": "齐嬷嬷是汴州人她刚刚正与",
+      "context_chars": 12,
+      "previous_words": [
+        "正",
+        "与"
+      ],
+      "actual_next": "郡主",
+      "source_sentence": "“齐嬷嬷是汴州人，她刚刚正与郡主说呢？"
+    },
+    {
+      "id": "阶上春漪_p7_s3_w10",
+      "novel": "阶上春漪",
+      "derived_corpus_line": 7,
+      "sentence_index": 3,
+      "target_word_index_one_based": 10,
+      "category": "虚词",
+      "context": "若是那人在今年的状元怎么",
+      "model_context_last_12_chars": "若是那人在今年的状元怎么",
+      "context_chars": 12,
+      "previous_words": [
+        "状元",
+        "怎么"
+      ],
+      "actual_next": "也",
+      "source_sentence": "若是那人在，今年的状元怎么也轮不到李征吧。”"
+    },
+    {
+      "id": "鶴唳華亭_p1_s2_w8",
+      "novel": "鶴唳華亭",
+      "derived_corpus_line": 1,
+      "sentence_index": 2,
+      "target_word_index_one_based": 8,
+      "category": "固定表达",
+      "context": "靖宁元年季春的这一日有畅",
+      "model_context_last_12_chars": "靖宁元年季春的这一日有畅",
+      "context_chars": 12,
+      "previous_words": [
+        "一日",
+        "有畅"
+      ],
+      "actual_next": "畅惠风",
+      "source_sentence": "靖宁元年季春的这一日，有畅畅惠风，容容流云。"
+    },
+    {
+      "id": "乌金坠_p31_s3_w8",
+      "novel": "乌金坠",
+      "derived_corpus_line": 31,
+      "sentence_index": 3,
+      "target_word_index_one_based": 8,
+      "category": "固定表达",
+      "context": "如今朝廷里的官员一造儿接",
+      "model_context_last_12_chars": "如今朝廷里的官员一造儿接",
+      "context_chars": 12,
+      "previous_words": [
+        "一造",
+        "儿接"
+      ],
+      "actual_next": "一造儿",
+      "source_sentence": "如今朝廷里的官员一造儿接一造儿地弹劾福海，人都给贬到乌苏里江管船工去了，这位留下怎么自处？"
+    },
+    {
+      "id": "剑拥明月_p62_s1_w7",
+      "novel": "剑拥明月",
+      "derived_corpus_line": 62,
+      "sentence_index": 1,
+      "target_word_index_one_based": 7,
+      "category": "人物指代",
+      "context": "寒雾缕缕缭绕天地雪白一色",
+      "model_context_last_12_chars": "寒雾缕缕缭绕天地雪白一色",
+      "context_chars": 12,
+      "previous_words": [
+        "雪白",
+        "一色"
+      ],
+      "actual_next": "他",
+      "source_sentence": "寒雾缕缕缭绕，天地雪白一色，他满肩是雪，衣袂浓如墨色，皮革蹀躞带收束着他纤细腰身，金质的锁扣闪烁的光华都是冷的。"
+    },
+    {
+      "id": "吉祥纹莲花楼_p14_s1_w8",
+      "novel": "吉祥纹莲花楼",
+      "derived_corpus_line": 14,
+      "sentence_index": 1,
+      "target_word_index_one_based": 8,
+      "category": "叙述动作",
+      "context": "一片漆黑之中那窗子上幽幽",
+      "model_context_last_12_chars": "一片漆黑之中那窗子上幽幽",
+      "context_chars": 12,
+      "previous_words": [
+        "上",
+        "幽幽"
+      ],
+      "actual_next": "忽忽",
+      "source_sentence": "一片漆黑之中，那窗子上幽幽忽忽飘着些碧绿色的点状影子，忽远忽近，只在对着他的这一扇窗上有。"
+    },
+    {
+      "id": "她不是潘金莲_p184_s1_w8",
+      "novel": "她不是潘金莲",
+      "derived_corpus_line": 184,
+      "sentence_index": 1,
+      "target_word_index_one_based": 8,
+      "category": "人物言行",
+      "context": "未几姚淳走到后头来同顾儿",
+      "model_context_last_12_chars": "未几姚淳走到后头来同顾儿",
+      "context_chars": 12,
+      "previous_words": [
+        "来同",
+        "顾儿"
+      ],
+      "actual_next": "说",
+      "source_sentence": "未几姚淳走到后头来同顾儿说：“车轮子有些散了架，你和六妹先过去。”"
+    },
+    {
+      "id": "姑母撩人_p1293_s2_w10",
+      "novel": "姑母撩人",
+      "derived_corpus_line": 1293,
+      "sentence_index": 2,
+      "target_word_index_one_based": 10,
+      "category": "称谓",
+      "context": "莲心刚使人传话来说是韫倩",
+      "model_context_last_12_chars": "莲心刚使人传话来说是韫倩",
+      "context_chars": 12,
+      "previous_words": [
+        "韫",
+        "倩"
+      ],
+      "actual_next": "姑娘",
+      "source_sentence": "莲心刚使人传话来，说是韫倩姑娘受了好大的罪！”"
+    },
+    {
+      "id": "孤城闭_p8_s3_w8",
+      "novel": "孤城闭",
+      "derived_corpus_line": 8,
+      "sentence_index": 3,
+      "target_word_index_one_based": 8,
+      "category": "虚词",
+      "context": "那步态一向从容的畜生舍弃",
+      "model_context_last_12_chars": "那步态一向从容的畜生舍弃",
+      "context_chars": 12,
+      "previous_words": [
+        "畜生",
+        "舍弃"
+      ],
+      "actual_next": "了",
+      "source_sentence": "那步态一向从容的畜生舍弃了它一步三叹的习惯，惊恐地奋蹄前奔，车下轴贯两挟朱轮，辘辘地穿行于杳无人影的巷道。"
+    },
+    {
+      "id": "折腰_p56_s1_w8",
+      "novel": "折腰",
+      "derived_corpus_line": 56,
+      "sentence_index": 1,
+      "target_word_index_one_based": 8,
+      "category": "固定表达",
+      "context": "陛下妾十五为君妇陛下待妾",
+      "model_context_last_12_chars": "陛下妾十五为君妇陛下待妾",
+      "context_chars": 12,
+      "previous_words": [
+        "待",
+        "妾"
+      ],
+      "actual_next": "情深义重",
+      "source_sentence": "“陛下，妾十五为君妇,陛下待妾，情深义重，陛下若去，妾岂有独活之理？"
+    },
+    {
+      "id": "招魂_p35_s2_w6",
+      "novel": "招魂",
+      "derived_corpus_line": 35,
+      "sentence_index": 2,
+      "target_word_index_one_based": 6,
+      "category": "人物指代",
+      "context": "倪青岚心中熨帖伸手摸了摸",
+      "model_context_last_12_chars": "倪青岚心中熨帖伸手摸了摸",
+      "context_chars": 12,
+      "previous_words": [
+        "伸手",
+        "摸了摸"
+      ],
+      "actual_next": "她",
+      "source_sentence": "倪青岚心中熨帖，伸手摸了摸她的脑袋。"
+    },
+    {
+      "id": "月中僧_p4_s2_w9",
+      "novel": "月中僧",
+      "derived_corpus_line": 4,
+      "sentence_index": 2,
+      "target_word_index_one_based": 9,
+      "category": "叙述动作",
+      "context": "一并连哥哥嫂嫂都要笑话说",
+      "model_context_last_12_chars": "一并连哥哥嫂嫂都要笑话说",
+      "context_chars": 12,
+      "previous_words": [
+        "笑话",
+        "说"
+      ],
+      "actual_next": "咱们",
+      "source_sentence": "一并连哥哥嫂嫂都要笑话，说咱们家老的不济事，我当嫂子的也不中用。"
+    },
+    {
+      "id": "negative_unknown",
+      "category": "工程负例",
+      "context": "龘",
+      "model_context_last_12_chars": "龘",
+      "actual_next": null
+    },
+    {
+      "id": "mixed_chinese_mode",
+      "category": "工程负例",
+      "context": "他abc",
+      "model_context_last_12_chars": "他abc",
+      "actual_next": null
+    }
+  ],
+  "english_contexts": [
+    "I am",
+    "hello",
+    "this is"
+  ]
+}
