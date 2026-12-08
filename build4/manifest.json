@@ -22,8 +22,8 @@
       "bytes": 3628
     },
     "patch_common.psm1": {
-      "sha256": "c2dd36cf90615870e8e00068f169332938346c6c1e0d9d699627186b82b52d64",
-      "bytes": 14718
+      "sha256": "d0b2cd0e53d23b236562883743dc6e332dc5a202df75741f0756cb5beaedbb2b",
+      "bytes": 14724
     },
     "rollback.ps1": {
       "sha256": "a3224afb0329e69bd2868f18d9bded3c72861955870f6fd688553fc03c68276e",
@@ -60,3 +60,4 @@
   "base_config_backup": "data-default-before.json",
   "server_rebuilt_for_revision_2": false
 }
+
