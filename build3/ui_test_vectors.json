@@ -1,0 +1,98 @@
+{
+  "scope": "16 书训练语料内确定性定性抽查，不是泛化测试集",
+  "candidate_source": "第五阶段生产引擎探针，且与直接古言 Ngram 逐例一致",
+  "source_file": "novel_gram_stage4/predictions/real_contexts_annotated.json",
+  "usage": "先粘贴 prefix_to_paste，再通过知意拼音输入并提交 word_to_commit；不能直接粘贴完整上下文来假定已触发联想。",
+  "vectors": [
+    {
+      "id": "乌金坠_p8_s1_w9",
+      "prefix_to_paste": "贵妃的视线重新落在凤袍",
+      "word_to_commit": "上",
+      "expected_context": "贵妃的视线重新落在凤袍上",
+      "expected_top5": [
+        "看",
+        "的",
+        "了",
+        "有",
+        "她"
+      ],
+      "actual_next_in_source_for_orientation_only": "看"
+    },
+    {
+      "id": "她不是潘金莲_p1_s2_w10",
+      "prefix_to_paste": "西屏扭头和那老船家说烦",
+      "word_to_commit": "您",
+      "expected_context": "西屏扭头和那老船家说烦您",
+      "expected_top5": [
+        "老人家",
+        "的",
+        "这",
+        "可",
+        "说"
+      ],
+      "actual_next_in_source_for_orientation_only": "老人家"
+    },
+    {
+      "id": "折腰_p214_s1_w8",
+      "prefix_to_paste": "大乔出神片刻最后轻轻摇",
+      "word_to_commit": "了",
+      "expected_context": "大乔出神片刻最后轻轻摇了",
+      "expected_top5": [
+        "摇头",
+        "摇",
+        "摇手",
+        "起来",
+        "她"
+      ],
+      "actual_next_in_source_for_orientation_only": "摇头"
+    },
+    {
+      "id": "有匪_p11_s2_w9",
+      "prefix_to_paste": "这一招叫做撞南山走的",
+      "word_to_commit": "乃是",
+      "expected_context": "这一招叫做撞南山走的乃是",
+      "expected_top5": [
+        "个",
+        "一位",
+        "四十八",
+        "一个",
+        "我"
+      ],
+      "actual_next_in_source_for_orientation_only": "四十八"
+    },
+    {
+      "id": "簪缨世族_p9_s1_w10",
+      "prefix_to_paste": "齐嬷嬷是汴州人她刚刚正",
+      "word_to_commit": "与",
+      "expected_context": "齐嬷嬷是汴州人她刚刚正与",
+      "expected_top5": [
+        "他",
+        "她",
+        "我",
+        "人",
+        "你"
+      ],
+      "actual_next_in_source_for_orientation_only": "郡主"
+    },
+    {
+      "id": "姑母撩人_p1293_s2_w10",
+      "prefix_to_paste": "莲心刚使人传话来说是韫",
+      "word_to_commit": "倩",
+      "expected_context": "莲心刚使人传话来说是韫倩",
+      "expected_top5": [
+        "的",
+        "姑娘",
+        "便",
+        "在",
+        "将"
+      ],
+      "actual_next_in_source_for_orientation_only": "姑娘"
+    }
+  ],
+  "negative_case": {
+    "id": "negative_unknown",
+    "context": "龘",
+    "expected_top5": [],
+    "verification": "生产引擎探针已验证为空；UI 仅在能实际通过知意提交该字时测试，直接粘贴不会触发提交后联想。"
+  }
+}

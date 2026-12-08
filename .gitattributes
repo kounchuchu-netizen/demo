@@ -4,3 +4,4 @@ first/bigram_by_book.csv filter=lfs diff=lfs merge=lfs -text
 build1/models/*.ngram -text
 build1/patches/*.patch -text
 build2/** -text
+build3/** -text
